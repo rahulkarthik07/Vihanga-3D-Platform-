@@ -1,0 +1,3895 @@
+[
+  {
+    "id": "sec-0",
+    "number": 0,
+    "title": "VIHANGA - Platform Overview",
+    "level": 1,
+    "category": "Overview & Product Vision",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<strong>VIHANGA</strong>",
+        "plain": "VIHANGA"
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Universal 3D Code Execution &amp; Visualization Platform</strong>",
+        "plain": "Universal 3D Code Execution & Visualization Platform"
+      },
+      {
+        "type": "paragraph",
+        "html": "<em>Write Code. Watch It Come Alive.</em>",
+        "plain": "Write Code. Watch It Come Alive."
+      }
+    ]
+  },
+  {
+    "id": "sec-1",
+    "number": 1,
+    "title": "1. PROJECT OVERVIEW",
+    "level": 1,
+    "category": "Overview & Product Vision",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga is an interactive programming environment that transforms program execution into an automatically generated 3D visual experience. Instead of only showing the final output of a program, Vihanga shows what happened while the program was executing.",
+        "plain": "Vihanga is an interactive programming environment that transforms program execution into an automatically generated 3D visual experience. Instead of only showing the final output of a program, Vihanga shows what happened while the program was executing."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>USER WRITES CODE       ↓CODE IS EXECUTED       ↓EXECUTION IS OBSERVED       ↓EXECUTION EVENTS ARE GENERATED       ↓EVENTS ARE CONVERTED INTO 3D OBJECTS       ↓OBJECTS ARE ANIMATED       ↓USER WATCHES THE PROGRAM EXECUTE</code>",
+        "plain": "USER WRITES CODE       ↓CODE IS EXECUTED       ↓EXECUTION IS OBSERVED       ↓EXECUTION EVENTS ARE GENERATED       ↓EVENTS ARE CONVERTED INTO 3D OBJECTS       ↓OBJECTS ARE ANIMATED       ↓USER WATCHES THE PROGRAM EXECUTE"
+      }
+    ]
+  },
+  {
+    "id": "sec-2",
+    "number": 2,
+    "title": "2. CORE VISION",
+    "level": 1,
+    "category": "Overview & Product Vision",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "The main objective is to allow a student to write normal code and watch the computer actually perform that code as an automatic 3D animation.",
+        "plain": "The main objective is to allow a student to write normal code and watch the computer actually perform that code as an automatic 3D animation."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>WRITE CODE    ↓CLICK RUN    ↓Vihanga understands the execution    ↓3D world is automatically generated    ↓Program executes    ↓3D objects move/change    ↓Code lines highlight    ↓Variables change    ↓Timeline progresses    ↓Final output appears</code>",
+        "plain": "WRITE CODE    ↓CLICK RUN    ↓Vihanga understands the execution    ↓3D world is automatically generated    ↓Program executes    ↓3D objects move/change    ↓Code lines highlight    ↓Variables change    ↓Timeline progresses    ↓Final output appears"
+      }
+    ]
+  },
+  {
+    "id": "sec-3",
+    "number": 3,
+    "title": "3. CORE PRODUCT PRINCIPLE",
+    "level": 1,
+    "category": "Overview & Product Vision",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "The visualization must represent what the program actually does. Decorative animations that are unrelated to execution must not be used.",
+        "plain": "The visualization must represent what the program actually does. Decorative animations that are unrelated to execution must not be used."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>CODE OPERATION      ↓EXECUTION EVENT      ↓PROGRAM STATE CHANGE      ↓3D STATE CHANGE      ↓ANIMATION</code>",
+        "plain": "CODE OPERATION      ↓EXECUTION EVENT      ↓PROGRAM STATE CHANGE      ↓3D STATE CHANGE      ↓ANIMATION"
+      },
+      {
+        "type": "paragraph",
+        "html": "Example: stack.append(20) becomes STACK_PUSH(20), a 3D object is created, it moves toward the stack, settles at the top, and the corresponding code line is highlighted.",
+        "plain": "Example: stack.append(20) becomes STACK_PUSH(20), a 3D object is created, it moves toward the stack, settles at the top, and the corresponding code line is highlighted."
+      }
+    ]
+  },
+  {
+    "id": "sec-4",
+    "number": 4,
+    "title": "4. WHAT MAKES VIHANGA DIFFERENT",
+    "level": 1,
+    "category": "Overview & Product Vision",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga focuses on combining the user&#x27;s own code, real execution, automatic 3D representation, and code/animation synchronization. The differentiation is that Vihanga attempts to turn the execution of the user&#x27;s own program into a 3D world automatically.",
+        "plain": "Vihanga focuses on combining the user's own code, real execution, automatic 3D representation, and code/animation synchronization. The differentiation is that Vihanga attempts to turn the execution of the user's own program into a 3D world automatically."
+      }
+    ]
+  },
+  {
+    "id": "sec-5",
+    "number": 5,
+    "title": "5. MAIN USER EXPERIENCE",
+    "level": 1,
+    "category": "Overview & Product Vision",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>HOME ↓START CODING ↓SELECT PYTHON ↓WRITE CODE ↓RUN ↓ANALYSE ↓EXECUTE ↓3D ANIMATION ↓OUTPUT + VARIABLES + MEMORY + COMPLEXITY</code>",
+        "plain": "HOME ↓START CODING ↓SELECT PYTHON ↓WRITE CODE ↓RUN ↓ANALYSE ↓EXECUTE ↓3D ANIMATION ↓OUTPUT + VARIABLES + MEMORY + COMPLEXITY"
+      }
+    ]
+  },
+  {
+    "id": "sec-6",
+    "number": 6,
+    "title": "6. TWO MAIN PRODUCT PATHS",
+    "level": 1,
+    "category": "Overview & Product Vision",
+    "items": []
+  },
+  {
+    "id": "sec-sub-7",
+    "number": 7,
+    "title": "Path A - Start Coding",
+    "level": 2,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>HOME ↓START CODING ↓Select Python ↓Code Studio ↓Write Code ↓Run ↓Execution Analysis ↓3D Visualization ↓Output</code>",
+        "plain": "HOME ↓START CODING ↓Select Python ↓Code Studio ↓Write Code ↓Run ↓Execution Analysis ↓3D Visualization ↓Output"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-8",
+    "number": 8,
+    "title": "Path B - Explore DSA",
+    "level": 2,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>HOME ↓EXPLORE DSA ↓Select Topic ↓Simple Explanation ↓Real-Life Example ↓Example Code ↓Run ↓Automatic 3D Visualization ↓Complexity ↓AI Tutor</code>",
+        "plain": "HOME ↓EXPLORE DSA ↓Select Topic ↓Simple Explanation ↓Real-Life Example ↓Example Code ↓Run ↓Automatic 3D Visualization ↓Complexity ↓AI Tutor"
+      }
+    ]
+  },
+  {
+    "id": "sec-7",
+    "number": 7,
+    "title": "7. CODE STUDIO",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>┌─────────────────────────────────────────────────────────────┐│ Vihanga    Python ▼       2D | 3D       Live Sync ●          │├──────────────────────┬──────────────────────────────────────┤│       CODE           │              3D WORLD                ││                      │                                      ││ 1 stack = []         │              STACK                   ││ 2 stack.append(10)   │                                      ││ 3 stack.append(20)   │            ┌──────┐                  ││ 4 stack.pop()        │            │  20  │                  ││                      │            ├──────┤                  ││                      │            │  10  │                  ││                      │            └──────┘                  │├──────────────────────┴──────────────────────────────────────┤│ ▶ Run   ⏸ Pause   ↻ Restart   Speed   Automatic ●            │├──────────────────────────────────────────────────────────────┤│ Variables | Memory | Output | Complexity | Timeline         │├──────────────────────────────────────────────────────────────┤│ 🤖 Ask Vihanga                                               │└──────────────────────────────────────────────────────────────┘</code>",
+        "plain": "┌─────────────────────────────────────────────────────────────┐│ Vihanga    Python ▼       2D | 3D       Live Sync ●          │├──────────────────────┬──────────────────────────────────────┤│       CODE           │              3D WORLD                ││                      │                                      ││ 1 stack = []         │              STACK                   ││ 2 stack.append(10)   │                                      ││ 3 stack.append(20)   │            ┌──────┐                  ││ 4 stack.pop()        │            │  20  │                  ││                      │            ├──────┤                  ││                      │            │  10  │                  ││                      │            └──────┘                  │├──────────────────────┴──────────────────────────────────────┤│ ▶ Run   ⏸ Pause   ↻ Restart   Speed   Automatic ●            │├──────────────────────────────────────────────────────────────┤│ Variables | Memory | Output | Complexity | Timeline         │├──────────────────────────────────────────────────────────────┤│ 🤖 Ask Vihanga                                               │└──────────────────────────────────────────────────────────────┘"
+      }
+    ]
+  },
+  {
+    "id": "sec-8",
+    "number": 8,
+    "title": "8. AUTOMATIC EXECUTION",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "The user presses Run once. Vihanga automatically executes the program and creates the visualization. Manual stepping is optional rather than the primary workflow.",
+        "plain": "The user presses Run once. Vihanga automatically executes the program and creates the visualization. Manual stepping is optional rather than the primary workflow."
+      },
+      {
+        "type": "bullet",
+        "html": "Run",
+        "plain": "Run"
+      },
+      {
+        "type": "bullet",
+        "html": "Pause",
+        "plain": "Pause"
+      },
+      {
+        "type": "bullet",
+        "html": "Restart",
+        "plain": "Restart"
+      },
+      {
+        "type": "bullet",
+        "html": "Speed",
+        "plain": "Speed"
+      },
+      {
+        "type": "bullet",
+        "html": "Timeline",
+        "plain": "Timeline"
+      },
+      {
+        "type": "bullet",
+        "html": "Optional manual Previous/Next",
+        "plain": "Optional manual Previous/Next"
+      },
+      {
+        "type": "bullet",
+        "html": "Automatic execution toggle",
+        "plain": "Automatic execution toggle"
+      },
+      {
+        "type": "paragraph",
+        "html": "Suggested speeds: 0.25x, 0.5x, 1x, 2x, and 4x.",
+        "plain": "Suggested speeds: 0.25x, 0.5x, 1x, 2x, and 4x."
+      }
+    ]
+  },
+  {
+    "id": "sec-9",
+    "number": 9,
+    "title": "9. EXECUTION PIPELINE",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>SOURCE CODE    ↓LANGUAGE PARSER    ↓AST / PROGRAM REPRESENTATION    ↓INSTRUMENTATION    ↓SAFE EXECUTION    ↓EXECUTION EVENT STREAM    ↓UNIVERSAL EVENT MODEL    ↓3D VISUALIZATION ENGINE    ↓ANIMATION</code>",
+        "plain": "SOURCE CODE    ↓LANGUAGE PARSER    ↓AST / PROGRAM REPRESENTATION    ↓INSTRUMENTATION    ↓SAFE EXECUTION    ↓EXECUTION EVENT STREAM    ↓UNIVERSAL EVENT MODEL    ↓3D VISUALIZATION ENGINE    ↓ANIMATION"
+      }
+    ]
+  },
+  {
+    "id": "sec-10",
+    "number": 10,
+    "title": "10. PYTHON EXECUTION ENGINE",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Python is the first supported language. Vihanga should use existing Python capabilities instead of attempting to create a complete Python compiler/interpreter.",
+        "plain": "Python is the first supported language. Vihanga should use existing Python capabilities instead of attempting to create a complete Python compiler/interpreter."
+      },
+      {
+        "type": "bullet",
+        "html": "ast",
+        "plain": "ast"
+      },
+      {
+        "type": "bullet",
+        "html": "compile()",
+        "plain": "compile()"
+      },
+      {
+        "type": "bullet",
+        "html": "controlled exec()",
+        "plain": "controlled exec()"
+      },
+      {
+        "type": "bullet",
+        "html": "sys.settrace()",
+        "plain": "sys.settrace()"
+      },
+      {
+        "type": "bullet",
+        "html": "subprocess/container isolation",
+        "plain": "subprocess/container isolation"
+      },
+      {
+        "type": "bullet",
+        "html": "execution instrumentation",
+        "plain": "execution instrumentation"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>Python Code    ↓AST    ↓Compile    ↓Instrumented Execution    ↓Trace Events    ↓Semantic Event Extraction</code>",
+        "plain": "Python Code    ↓AST    ↓Compile    ↓Instrumented Execution    ↓Trace Events    ↓Semantic Event Extraction"
+      }
+    ]
+  },
+  {
+    "id": "sec-11",
+    "number": 11,
+    "title": "11. AST ANALYSIS",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Python&#x27;s ast module is used to understand program structure. AST analysis identifies operations such as function calls, objects, methods, and arguments.",
+        "plain": "Python's ast module is used to understand program structure. AST analysis identifies operations such as function calls, objects, methods, and arguments."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>stack.append(20)Call ├── Object: stack ├── Method: append └── Argument: 20</code>",
+        "plain": "stack.append(20)Call ├── Object: stack ├── Method: append └── Argument: 20"
+      },
+      {
+        "type": "paragraph",
+        "html": "AST information is combined with runtime information to produce richer execution events.",
+        "plain": "AST information is combined with runtime information to produce richer execution events."
+      }
+    ]
+  },
+  {
+    "id": "sec-12",
+    "number": 12,
+    "title": "12. EXECUTION TRACING",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "sys.settrace() can observe runtime events such as line execution, function calls, function returns, and exceptions.",
+        "plain": "sys.settrace() can observe runtime events such as line execution, function calls, function returns, and exceptions."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>LINE 1LINE 2LINE 3LINE 4</code>",
+        "plain": "LINE 1LINE 2LINE 3LINE 4"
+      }
+    ]
+  },
+  {
+    "id": "sec-13",
+    "number": 13,
+    "title": "13. UNIVERSAL EXECUTION EVENT MODEL",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "PROGRAM_START / PROGRAM_END",
+        "plain": "PROGRAM_START / PROGRAM_END"
+      },
+      {
+        "type": "bullet",
+        "html": "VARIABLE_CREATE / VARIABLE_UPDATE / VARIABLE_DELETE",
+        "plain": "VARIABLE_CREATE / VARIABLE_UPDATE / VARIABLE_DELETE"
+      },
+      {
+        "type": "bullet",
+        "html": "ARRAY_CREATE / ARRAY_ACCESS / ARRAY_UPDATE",
+        "plain": "ARRAY_CREATE / ARRAY_ACCESS / ARRAY_UPDATE"
+      },
+      {
+        "type": "bullet",
+        "html": "LIST_CREATE / LIST_APPEND / LIST_REMOVE",
+        "plain": "LIST_CREATE / LIST_APPEND / LIST_REMOVE"
+      },
+      {
+        "type": "bullet",
+        "html": "STACK_PUSH / STACK_POP",
+        "plain": "STACK_PUSH / STACK_POP"
+      },
+      {
+        "type": "bullet",
+        "html": "QUEUE_ENQUEUE / QUEUE_DEQUEUE",
+        "plain": "QUEUE_ENQUEUE / QUEUE_DEQUEUE"
+      },
+      {
+        "type": "bullet",
+        "html": "NODE_CREATE / NODE_DELETE / LINK_CREATE / LINK_REMOVE",
+        "plain": "NODE_CREATE / NODE_DELETE / LINK_CREATE / LINK_REMOVE"
+      },
+      {
+        "type": "bullet",
+        "html": "COMPARE / SWAP / MOVE",
+        "plain": "COMPARE / SWAP / MOVE"
+      },
+      {
+        "type": "bullet",
+        "html": "FUNCTION_CALL / FUNCTION_RETURN",
+        "plain": "FUNCTION_CALL / FUNCTION_RETURN"
+      },
+      {
+        "type": "bullet",
+        "html": "LOOP_START / LOOP_ITERATION / LOOP_END",
+        "plain": "LOOP_START / LOOP_ITERATION / LOOP_END"
+      },
+      {
+        "type": "bullet",
+        "html": "BRANCH / EXCEPTION",
+        "plain": "BRANCH / EXCEPTION"
+      },
+      {
+        "type": "bullet",
+        "html": "OBJECT_CREATE / OBJECT_UPDATE / OBJECT_DELETE",
+        "plain": "OBJECT_CREATE / OBJECT_UPDATE / OBJECT_DELETE"
+      },
+      {
+        "type": "bullet",
+        "html": "MEMORY_ALLOCATE / MEMORY_FREE",
+        "plain": "MEMORY_ALLOCATE / MEMORY_FREE"
+      },
+      {
+        "type": "bullet",
+        "html": "LIBRARY_CALL / LIBRARY_RETURN",
+        "plain": "LIBRARY_CALL / LIBRARY_RETURN"
+      },
+      {
+        "type": "bullet",
+        "html": "OUTPUT",
+        "plain": "OUTPUT"
+      }
+    ]
+  },
+  {
+    "id": "sec-14",
+    "number": 14,
+    "title": "14. UNIVERSAL EVENT FORMAT",
+    "level": 1,
+    "category": "Code Studio & Execution Engine",
+    "items": [
+      {
+        "type": "code",
+        "html": "<code>{  &quot;type&quot;: &quot;STACK_PUSH&quot;,  &quot;timestamp&quot;: 1250,  &quot;line&quot;: 4,  &quot;function&quot;: &quot;main&quot;,  &quot;data&quot;: {    &quot;value&quot;: 20  }}</code>",
+        "plain": "{  \"type\": \"STACK_PUSH\",  \"timestamp\": 1250,  \"line\": 4,  \"function\": \"main\",  \"data\": {    \"value\": 20  }}"
+      },
+      {
+        "type": "code",
+        "html": "<code>{  &quot;type&quot;: &quot;FUNCTION_CALL&quot;,  &quot;timestamp&quot;: 1800,  &quot;line&quot;: 12,  &quot;function&quot;: &quot;calculate&quot;,  &quot;data&quot;: {    &quot;arguments&quot;: [&quot;10&quot;, &quot;20&quot;]  }}</code>",
+        "plain": "{  \"type\": \"FUNCTION_CALL\",  \"timestamp\": 1800,  \"line\": 12,  \"function\": \"calculate\",  \"data\": {    \"arguments\": [\"10\", \"20\"]  }}"
+      }
+    ]
+  },
+  {
+    "id": "sec-15",
+    "number": 15,
+    "title": "15. UNIVERSAL 3D VISUALIZATION ENGINE",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>EXECUTION EVENT      ↓EVENT MAPPER      ↓3D OBJECT      ↓3D STATE      ↓ANIMATION</code>",
+        "plain": "EXECUTION EVENT      ↓EVENT MAPPER      ↓3D OBJECT      ↓3D STATE      ↓ANIMATION"
+      },
+      {
+        "type": "paragraph",
+        "html": "The renderer receives standardized execution events rather than depending directly on Python syntax.",
+        "plain": "The renderer receives standardized execution events rather than depending directly on Python syntax."
+      }
+    ]
+  },
+  {
+    "id": "sec-16",
+    "number": 16,
+    "title": "16. SEMANTIC 3D VISUALIZATION",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "When Vihanga understands an operation, it provides a specialized visualization.",
+        "plain": "When Vihanga understands an operation, it provides a specialized visualization."
+      },
+      {
+        "type": "bullet",
+        "html": "Arrays: 3D boxes with indices",
+        "plain": "Arrays: 3D boxes with indices"
+      },
+      {
+        "type": "bullet",
+        "html": "Stacks: vertical 3D blocks with TOP",
+        "plain": "Stacks: vertical 3D blocks with TOP"
+      },
+      {
+        "type": "bullet",
+        "html": "Queues: objects enter from rear and leave from front",
+        "plain": "Queues: objects enter from rear and leave from front"
+      },
+      {
+        "type": "bullet",
+        "html": "Linked Lists: 3D nodes with animated connections",
+        "plain": "Linked Lists: 3D nodes with animated connections"
+      },
+      {
+        "type": "bullet",
+        "html": "Trees: nodes appear and connect hierarchically",
+        "plain": "Trees: nodes appear and connect hierarchically"
+      },
+      {
+        "type": "bullet",
+        "html": "Graphs: nodes and edges are created dynamically",
+        "plain": "Graphs: nodes and edges are created dynamically"
+      }
+    ]
+  },
+  {
+    "id": "sec-17",
+    "number": 17,
+    "title": "17. GENERIC 3D VISUALIZATION",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga must not fail simply because it does not have a custom animation for a particular operation. Unknown or complex operations receive a generic 3D representation.",
+        "plain": "Vihanga must not fail simply because it does not have a custom animation for a particular operation. Unknown or complex operations receive a generic 3D representation."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>UNKNOWN OPERATION      ↓GENERIC EXECUTION EVENT      ↓3D MODULE / FUNCTION OBJECT      ↓3D INPUTS      ↓3D PROCESSING      ↓3D OUTPUT</code>",
+        "plain": "UNKNOWN OPERATION      ↓GENERIC EXECUTION EVENT      ↓3D MODULE / FUNCTION OBJECT      ↓3D INPUTS      ↓3D PROCESSING      ↓3D OUTPUT"
+      }
+    ]
+  },
+  {
+    "id": "sec-18",
+    "number": 18,
+    "title": "18. UNIVERSAL 3D REPRESENTATION",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Variable → 3D container",
+        "plain": "Variable → 3D container"
+      },
+      {
+        "type": "bullet",
+        "html": "Number → 3D value object",
+        "plain": "Number → 3D value object"
+      },
+      {
+        "type": "bullet",
+        "html": "String → 3D text/value object",
+        "plain": "String → 3D text/value object"
+      },
+      {
+        "type": "bullet",
+        "html": "List → 3D collection",
+        "plain": "List → 3D collection"
+      },
+      {
+        "type": "bullet",
+        "html": "Dictionary → 3D key-value structure",
+        "plain": "Dictionary → 3D key-value structure"
+      },
+      {
+        "type": "bullet",
+        "html": "Object → 3D object/container",
+        "plain": "Object → 3D object/container"
+      },
+      {
+        "type": "bullet",
+        "html": "Function → 3D function module",
+        "plain": "Function → 3D function module"
+      },
+      {
+        "type": "bullet",
+        "html": "Function Call → 3D execution path",
+        "plain": "Function Call → 3D execution path"
+      },
+      {
+        "type": "bullet",
+        "html": "Loop → 3D repeated execution path",
+        "plain": "Loop → 3D repeated execution path"
+      },
+      {
+        "type": "bullet",
+        "html": "Library → 3D module",
+        "plain": "Library → 3D module"
+      },
+      {
+        "type": "bullet",
+        "html": "Output → 3D result object",
+        "plain": "Output → 3D result object"
+      },
+      {
+        "type": "bullet",
+        "html": "Exception → 3D error state",
+        "plain": "Exception → 3D error state"
+      }
+    ]
+  },
+  {
+    "id": "sec-19",
+    "number": 19,
+    "title": "19. KNOWN VS UNKNOWN OPERATIONS",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>             EXECUTION                 ↓        ┌────────┴────────┐        ↓                 ↓KNOWN OPERATION      UNKNOWN OPERATION        ↓                 ↓SPECIALIZED 3D       GENERIC 3DANIMATION            REPRESENTATION</code>",
+        "plain": "EXECUTION                 ↓        ┌────────┴────────┐        ↓                 ↓KNOWN OPERATION      UNKNOWN OPERATION        ↓                 ↓SPECIALIZED 3D       GENERIC 3DANIMATION            REPRESENTATION"
+      }
+    ]
+  },
+  {
+    "id": "sec-20",
+    "number": 20,
+    "title": "20. PYTHON LIBRARIES",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga should not require every Python library to have a manually designed visualization. The architecture supports three levels:",
+        "plain": "Vihanga should not require every Python library to have a manually designed visualization. The architecture supports three levels:"
+      },
+      {
+        "type": "bullet",
+        "html": "Level 1 - Built-in semantic support: lists, dictionaries, functions, loops, conditions, classes, DSA operations.",
+        "plain": "Level 1 - Built-in semantic support: lists, dictionaries, functions, loops, conditions, classes, DSA operations."
+      },
+      {
+        "type": "bullet",
+        "html": "Level 2 - Library adapters: NumPy, SciPy, Pandas, Matplotlib, and machine-learning libraries.",
+        "plain": "Level 2 - Library adapters: NumPy, SciPy, Pandas, Matplotlib, and machine-learning libraries."
+      },
+      {
+        "type": "bullet",
+        "html": "Level 3 - Generic fallback: unknown libraries still produce a generic 3D representation.",
+        "plain": "Level 3 - Generic fallback: unknown libraries still produce a generic 3D representation."
+      }
+    ]
+  },
+  {
+    "id": "sec-21",
+    "number": 21,
+    "title": "21. NUMPY SUPPORT",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>import numpy as nparr = np.array([10, 20, 30])result = arr * 2</code>",
+        "plain": "import numpy as nparr = np.array([10, 20, 30])result = arr * 2"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>ARRAY[10] [20] [30]       ↓MULTIPLY       ↓[20] [40] [60]</code>",
+        "plain": "ARRAY[10] [20] [30]       ↓MULTIPLY       ↓[20] [40] [60]"
+      }
+    ]
+  },
+  {
+    "id": "sec-22",
+    "number": 22,
+    "title": "22. SCIPY SUPPORT",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>from scipy.optimize import minimizeresult = minimize(    lambda x: (x - 5) ** 2,    0)</code>",
+        "plain": "from scipy.optimize import minimizeresult = minimize(    lambda x: (x - 5) ** 2,    0)"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>SCIPY MODULE     ↓MINIMIZE()     ↓INPUT     ↓ITERATIONS / PROCESSING     ↓RESULT</code>",
+        "plain": "SCIPY MODULE     ↓MINIMIZE()     ↓INPUT     ↓ITERATIONS / PROCESSING     ↓RESULT"
+      },
+      {
+        "type": "paragraph",
+        "html": "If a specialized SciPy adapter exists, it can provide a domain-specific animation. Otherwise, the generic 3D execution representation is used.",
+        "plain": "If a specialized SciPy adapter exists, it can provide a domain-specific animation. Otherwise, the generic 3D execution representation is used."
+      }
+    ]
+  },
+  {
+    "id": "sec-23",
+    "number": 23,
+    "title": "23. PANDAS SUPPORT",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "code",
+        "html": "<code>import pandas as pddf = pd.DataFrame({    &quot;Name&quot;: [&quot;A&quot;, &quot;B&quot;],    &quot;Score&quot;: [80, 90]})</code>",
+        "plain": "import pandas as pddf = pd.DataFrame({    \"Name\": [\"A\", \"B\"],    \"Score\": [80, 90]})"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>        DATAFRAME ┌───────────────────┐ │ Name │ Score      │ ├──────┼────────────┤ │ A    │ 80         │ │ B    │ 90         │ └───────────────────┘</code>",
+        "plain": "DATAFRAME ┌───────────────────┐ │ Name │ Score      │ ├──────┼────────────┤ │ A    │ 80         │ │ B    │ 90         │ └───────────────────┘"
+      }
+    ]
+  },
+  {
+    "id": "sec-24",
+    "number": 24,
+    "title": "24. FUNCTION VISUALIZATION",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>def add(a, b):    return a + bresult = add(10, 20)</code>",
+        "plain": "def add(a, b):    return a + bresult = add(10, 20)"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>MAIN PROGRAM     │     ↓CALL add()     │     ▼┌──────────────┐│ FUNCTION     ││ add          ││ a = 10       ││ b = 20       │└──────┬───────┘       ↓      30       ↓RETURN</code>",
+        "plain": "MAIN PROGRAM     │     ↓CALL add()     │     ▼┌──────────────┐│ FUNCTION     ││ add          ││ a = 10       ││ b = 20       │└──────┬───────┘       ↓      30       ↓RETURN"
+      }
+    ]
+  },
+  {
+    "id": "sec-25",
+    "number": 25,
+    "title": "25. RECURSION VISUALIZATION",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>┌───────────────┐│ factorial(1)  │├───────────────┤│ factorial(2)  │├───────────────┤│ factorial(3)  │├───────────────┤│ factorial(4)  │└───────────────┘</code>",
+        "plain": "┌───────────────┐│ factorial(1)  │├───────────────┤│ factorial(2)  │├───────────────┤│ factorial(3)  │├───────────────┤│ factorial(4)  │└───────────────┘"
+      }
+    ]
+  },
+  {
+    "id": "sec-26",
+    "number": 26,
+    "title": "26. CONDITIONALS",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>if x &gt; 10:    print(&quot;Large&quot;)else:    print(&quot;Small&quot;)</code>",
+        "plain": "if x > 10:    print(\"Large\")else:    print(\"Small\")"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>             x &gt; 10?             /                TRUE    FALSE            ↓        ↓         Branch    Branch</code>",
+        "plain": "x > 10?             /                TRUE    FALSE            ↓        ↓         Branch    Branch"
+      }
+    ]
+  },
+  {
+    "id": "sec-27",
+    "number": 27,
+    "title": "27. LOOPS",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>for i in range(5):    print(i)</code>",
+        "plain": "for i in range(5):    print(i)"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>ITERATION 1ITERATION 2ITERATION 3ITERATION 4ITERATION 5</code>",
+        "plain": "ITERATION 1ITERATION 2ITERATION 3ITERATION 4ITERATION 5"
+      },
+      {
+        "type": "paragraph",
+        "html": "Large loops should be aggregated rather than producing an enormous animation stream.",
+        "plain": "Large loops should be aggregated rather than producing an enormous animation stream."
+      }
+    ]
+  },
+  {
+    "id": "sec-28",
+    "number": 28,
+    "title": "28. MEMORY VISUALIZATION",
+    "level": 1,
+    "category": "Universal 3D Visualization Engine",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>x = 10y = 20</code>",
+        "plain": "x = 10y = 20"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>┌───────┐│ x=10  │└───────┘┌───────┐│ y=20  │└───────┘</code>",
+        "plain": "┌───────┐│ x=10  │└───────┘┌───────┐│ y=20  │└───────┘"
+      }
+    ]
+  },
+  {
+    "id": "sec-29",
+    "number": 29,
+    "title": "29. DSA VISUALIZATION",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Arrays",
+        "plain": "Arrays"
+      },
+      {
+        "type": "bullet",
+        "html": "Stacks",
+        "plain": "Stacks"
+      },
+      {
+        "type": "bullet",
+        "html": "Queues",
+        "plain": "Queues"
+      },
+      {
+        "type": "bullet",
+        "html": "Linked Lists",
+        "plain": "Linked Lists"
+      },
+      {
+        "type": "bullet",
+        "html": "Trees",
+        "plain": "Trees"
+      },
+      {
+        "type": "bullet",
+        "html": "Graphs",
+        "plain": "Graphs"
+      },
+      {
+        "type": "bullet",
+        "html": "Hash Tables",
+        "plain": "Hash Tables"
+      },
+      {
+        "type": "bullet",
+        "html": "Heaps",
+        "plain": "Heaps"
+      },
+      {
+        "type": "bullet",
+        "html": "Tries",
+        "plain": "Tries"
+      },
+      {
+        "type": "bullet",
+        "html": "Linear Search",
+        "plain": "Linear Search"
+      },
+      {
+        "type": "bullet",
+        "html": "Binary Search",
+        "plain": "Binary Search"
+      },
+      {
+        "type": "bullet",
+        "html": "Bubble Sort",
+        "plain": "Bubble Sort"
+      },
+      {
+        "type": "bullet",
+        "html": "Selection Sort",
+        "plain": "Selection Sort"
+      },
+      {
+        "type": "bullet",
+        "html": "Insertion Sort",
+        "plain": "Insertion Sort"
+      },
+      {
+        "type": "bullet",
+        "html": "Merge Sort",
+        "plain": "Merge Sort"
+      },
+      {
+        "type": "bullet",
+        "html": "Quick Sort",
+        "plain": "Quick Sort"
+      },
+      {
+        "type": "bullet",
+        "html": "BFS",
+        "plain": "BFS"
+      },
+      {
+        "type": "bullet",
+        "html": "DFS",
+        "plain": "DFS"
+      },
+      {
+        "type": "bullet",
+        "html": "Dijkstra",
+        "plain": "Dijkstra"
+      },
+      {
+        "type": "bullet",
+        "html": "Dynamic Programming examples",
+        "plain": "Dynamic Programming examples"
+      }
+    ]
+  },
+  {
+    "id": "sec-30",
+    "number": 30,
+    "title": "30. SORTING ANIMATION",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>[5] [2] [8] [1]     ↓COMPARE 5 and 2     ↓SWAP     ↓[2] [5] [8] [1]     ↓COMPARE     ↓...</code>",
+        "plain": "[5] [2] [8] [1]     ↓COMPARE 5 and 2     ↓SWAP     ↓[2] [5] [8] [1]     ↓COMPARE     ↓..."
+      }
+    ]
+  },
+  {
+    "id": "sec-31",
+    "number": 31,
+    "title": "31. MERGE SORT SHOWCASE",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>[8 3 5 1]      ↓[8 3] [5 1]      ↓[8] [3] [5] [1]      ↓COMPARE      ↓[3 8] [1 5]      ↓MERGE      ↓[1 3 5 8]</code>",
+        "plain": "[8 3 5 1]      ↓[8 3] [5 1]      ↓[8] [3] [5] [1]      ↓COMPARE      ↓[3 8] [1 5]      ↓MERGE      ↓[1 3 5 8]"
+      },
+      {
+        "type": "paragraph",
+        "html": "Metrics: comparisons, array accesses, assignments, function calls, and recursion depth. Theoretical complexity: Best O(n log n), Average O(n log n), Worst O(n log n), Auxiliary Space O(n).",
+        "plain": "Metrics: comparisons, array accesses, assignments, function calls, and recursion depth. Theoretical complexity: Best O(n log n), Average O(n log n), Worst O(n log n), Auxiliary Space O(n)."
+      }
+    ]
+  },
+  {
+    "id": "sec-32",
+    "number": 32,
+    "title": "32. BINARY SEARCH",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>[10] [20] [30] [40] [50] [60] [70]                 ↑                MID</code>",
+        "plain": "[10] [20] [30] [40] [50] [60] [70]                 ↑                MID"
+      },
+      {
+        "type": "paragraph",
+        "html": "Vihanga focuses the current midpoint, compares the target, visually rejects one half, focuses the next midpoint, and repeats.",
+        "plain": "Vihanga focuses the current midpoint, compares the target, visually rejects one half, focuses the next midpoint, and repeats."
+      }
+    ]
+  },
+  {
+    "id": "sec-33",
+    "number": 33,
+    "title": "33. CODE-LINE SYNCHRONIZATION",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Code: stack.append(20)             ↓3D:   20 enters stack             ↓Timeline: Event 4             ↓Variables: stack = [10,20]</code>",
+        "plain": "Code: stack.append(20)             ↓3D:   20 enters stack             ↓Timeline: Event 4             ↓Variables: stack = [10,20]"
+      }
+    ]
+  },
+  {
+    "id": "sec-34",
+    "number": 34,
+    "title": "34. EXECUTION TIMELINE",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>START ●────●────●────●────● 1    2    3    4    5              ↑           CURRENT</code>",
+        "plain": "START ●────●────●────●────● 1    2    3    4    5              ↑           CURRENT"
+      }
+    ]
+  },
+  {
+    "id": "sec-35",
+    "number": 35,
+    "title": "35. VARIABLES PANEL",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>VARIABLESstack = [10, 20]top = 20size = 2</code>",
+        "plain": "VARIABLESstack = [10, 20]top = 20size = 2"
+      }
+    ]
+  },
+  {
+    "id": "sec-36",
+    "number": 36,
+    "title": "36. OUTPUT PANEL",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>OUTPUT2010Done</code>",
+        "plain": "OUTPUT2010Done"
+      },
+      {
+        "type": "paragraph",
+        "html": "The normal program output remains available and is not replaced by visualization.",
+        "plain": "The normal program output remains available and is not replaced by visualization."
+      }
+    ]
+  },
+  {
+    "id": "sec-37",
+    "number": 37,
+    "title": "37. COMPLEXITY ANALYSIS",
+    "level": 1,
+    "category": "DSA Visualization & Algorithms",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga should show both measured runtime metrics and theoretical complexity. Measured operation counts must not be incorrectly presented as proof of Big-O complexity.",
+        "plain": "Vihanga should show both measured runtime metrics and theoretical complexity. Measured operation counts must not be incorrectly presented as proof of Big-O complexity."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>Comparisons: 12Array Accesses: 20Assignments: 8Swaps: 4Function Calls: 6Recursion Depth: 3</code>",
+        "plain": "Comparisons: 12Array Accesses: 20Assignments: 8Swaps: 4Function Calls: 6Recursion Depth: 3"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>TIMEBest: O(n)Average: O(n log n)Worst: O(n²)SPACEO(n)</code>",
+        "plain": "TIMEBest: O(n)Average: O(n log n)Worst: O(n²)SPACEO(n)"
+      }
+    ]
+  },
+  {
+    "id": "sec-38",
+    "number": 38,
+    "title": "38. ERROR HANDLING",
+    "level": 1,
+    "category": "Error Handling, Security & Scaling",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>WHERELine 2WHATIndex 5 is outside the array.WHYThe array contains indices 0, 1 and 2.HOW TO FIXUse a valid index.</code>",
+        "plain": "WHERELine 2WHATIndex 5 is outside the array.WHYThe array contains indices 0, 1 and 2.HOW TO FIXUse a valid index."
+      },
+      {
+        "type": "bullet",
+        "html": "Syntax errors",
+        "plain": "Syntax errors"
+      },
+      {
+        "type": "bullet",
+        "html": "Runtime errors",
+        "plain": "Runtime errors"
+      },
+      {
+        "type": "bullet",
+        "html": "Type errors",
+        "plain": "Type errors"
+      },
+      {
+        "type": "bullet",
+        "html": "Index errors",
+        "plain": "Index errors"
+      },
+      {
+        "type": "bullet",
+        "html": "Null/reference errors",
+        "plain": "Null/reference errors"
+      },
+      {
+        "type": "bullet",
+        "html": "Unsupported operations",
+        "plain": "Unsupported operations"
+      },
+      {
+        "type": "bullet",
+        "html": "Infinite loops",
+        "plain": "Infinite loops"
+      },
+      {
+        "type": "bullet",
+        "html": "Resource-limit errors",
+        "plain": "Resource-limit errors"
+      }
+    ]
+  },
+  {
+    "id": "sec-39",
+    "number": 39,
+    "title": "39. UNKNOWN OPERATION HANDLING",
+    "level": 1,
+    "category": "Error Handling, Security & Scaling",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>CODE ↓EXECUTION ↓GENERIC EVENT ↓GENERIC 3D REPRESENTATION ↓OUTPUT</code>",
+        "plain": "CODE ↓EXECUTION ↓GENERIC EVENT ↓GENERIC 3D REPRESENTATION ↓OUTPUT"
+      },
+      {
+        "type": "paragraph",
+        "html": "Vihanga must never silently rewrite user code.",
+        "plain": "Vihanga must never silently rewrite user code."
+      }
+    ]
+  },
+  {
+    "id": "sec-40",
+    "number": 40,
+    "title": "40. EXECUTION SECURITY",
+    "level": 1,
+    "category": "Error Handling, Security & Scaling",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>USER CODE    ↓EXECUTION API    ↓SECURE SANDBOX    ↓LIMITED PROCESS    ↓EXECUTION EVENTS    ↓Vihanga</code>",
+        "plain": "USER CODE    ↓EXECUTION API    ↓SECURE SANDBOX    ↓LIMITED PROCESS    ↓EXECUTION EVENTS    ↓Vihanga"
+      },
+      {
+        "type": "bullet",
+        "html": "CPU limit",
+        "plain": "CPU limit"
+      },
+      {
+        "type": "bullet",
+        "html": "Memory limit",
+        "plain": "Memory limit"
+      },
+      {
+        "type": "bullet",
+        "html": "Execution timeout",
+        "plain": "Execution timeout"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum execution steps",
+        "plain": "Maximum execution steps"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum event count",
+        "plain": "Maximum event count"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum output size",
+        "plain": "Maximum output size"
+      },
+      {
+        "type": "bullet",
+        "html": "Filesystem restrictions",
+        "plain": "Filesystem restrictions"
+      },
+      {
+        "type": "bullet",
+        "html": "Network restrictions",
+        "plain": "Network restrictions"
+      },
+      {
+        "type": "bullet",
+        "html": "Process isolation",
+        "plain": "Process isolation"
+      },
+      {
+        "type": "bullet",
+        "html": "Infinite-loop protection",
+        "plain": "Infinite-loop protection"
+      },
+      {
+        "type": "paragraph",
+        "html": "For production, use established sandbox/container infrastructure rather than attempting to invent a security sandbox from scratch.",
+        "plain": "For production, use established sandbox/container infrastructure rather than attempting to invent a security sandbox from scratch."
+      }
+    ]
+  },
+  {
+    "id": "sec-41",
+    "number": 41,
+    "title": "41. LARGE PROGRAM HANDLING",
+    "level": 1,
+    "category": "Error Handling, Security & Scaling",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>CODE ↓EXECUTION ↓EVENT MONITOR ↓EVENT LIMIT? ├── NO → continue └── YES       ↓aggregate / summarize / stop safely</code>",
+        "plain": "CODE ↓EXECUTION ↓EVENT MONITOR ↓EVENT LIMIT? ├── NO → continue └── YES       ↓aggregate / summarize / stop safely"
+      },
+      {
+        "type": "paragraph",
+        "html": "Example: instead of animating one billion loop iterations individually, show a summary such as &#x27;100,000 iterations completed&#x27; after safe aggregation.",
+        "plain": "Example: instead of animating one billion loop iterations individually, show a summary such as '100,000 iterations completed' after safe aggregation."
+      }
+    ]
+  },
+  {
+    "id": "sec-42",
+    "number": 42,
+    "title": "42. UNIVERSAL VISUALIZATION SCALING",
+    "level": 1,
+    "category": "Error Handling, Security & Scaling",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>SMALL PROGRAM ↓DETAILED 3DMEDIUM PROGRAM ↓SIMPLIFIED 3DLARGE PROGRAM ↓AGGREGATED 3DEXTREMELY LARGE PROGRAM ↓STATISTICAL / ABSTRACT 3D</code>",
+        "plain": "SMALL PROGRAM ↓DETAILED 3DMEDIUM PROGRAM ↓SIMPLIFIED 3DLARGE PROGRAM ↓AGGREGATED 3DEXTREMELY LARGE PROGRAM ↓STATISTICAL / ABSTRACT 3D"
+      },
+      {
+        "type": "paragraph",
+        "html": "The objective is to keep 3D available while changing visual detail according to program complexity and device capability.",
+        "plain": "The objective is to keep 3D available while changing visual detail according to program complexity and device capability."
+      }
+    ]
+  },
+  {
+    "id": "sec-43",
+    "number": 43,
+    "title": "43. DEVICE PERFORMANCE",
+    "level": 1,
+    "category": "Error Handling, Security & Scaling",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "WebGL capability",
+        "plain": "WebGL capability"
+      },
+      {
+        "type": "bullet",
+        "html": "Renderer information where available",
+        "plain": "Renderer information where available"
+      },
+      {
+        "type": "bullet",
+        "html": "Frame-rate measurement",
+        "plain": "Frame-rate measurement"
+      },
+      {
+        "type": "bullet",
+        "html": "Browser capability",
+        "plain": "Browser capability"
+      },
+      {
+        "type": "bullet",
+        "html": "Device performance",
+        "plain": "Device performance"
+      },
+      {
+        "type": "bullet",
+        "html": "Manual quality setting",
+        "plain": "Manual quality setting"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>HIGH ↓Detailed 3DMEDIUM ↓Optimized 3DLOW ↓Lightweight 3D</code>",
+        "plain": "HIGH ↓Detailed 3DMEDIUM ↓Optimized 3DLOW ↓Lightweight 3D"
+      }
+    ]
+  },
+  {
+    "id": "sec-44",
+    "number": 44,
+    "title": "44. 3D TECHNOLOGY",
+    "level": 1,
+    "category": "3D Graphics, Architecture & Polyglot",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "React",
+        "plain": "React"
+      },
+      {
+        "type": "bullet",
+        "html": "TypeScript",
+        "plain": "TypeScript"
+      },
+      {
+        "type": "bullet",
+        "html": "Three.js",
+        "plain": "Three.js"
+      },
+      {
+        "type": "bullet",
+        "html": "React Three Fiber",
+        "plain": "React Three Fiber"
+      },
+      {
+        "type": "bullet",
+        "html": "@react-three/drei",
+        "plain": "@react-three/drei"
+      },
+      {
+        "type": "bullet",
+        "html": "Framer Motion",
+        "plain": "Framer Motion"
+      },
+      {
+        "type": "bullet",
+        "html": "Monaco Editor",
+        "plain": "Monaco Editor"
+      },
+      {
+        "type": "bullet",
+        "html": "Recharts",
+        "plain": "Recharts"
+      },
+      {
+        "type": "bullet",
+        "html": "Lucide Icons",
+        "plain": "Lucide Icons"
+      }
+    ]
+  },
+  {
+    "id": "sec-45",
+    "number": 45,
+    "title": "45. 3D OBJECT SYSTEM",
+    "level": 1,
+    "category": "3D Graphics, Architecture & Polyglot",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "VariableObject",
+        "plain": "VariableObject"
+      },
+      {
+        "type": "bullet",
+        "html": "ArrayObject",
+        "plain": "ArrayObject"
+      },
+      {
+        "type": "bullet",
+        "html": "StackObject",
+        "plain": "StackObject"
+      },
+      {
+        "type": "bullet",
+        "html": "QueueObject",
+        "plain": "QueueObject"
+      },
+      {
+        "type": "bullet",
+        "html": "NodeObject",
+        "plain": "NodeObject"
+      },
+      {
+        "type": "bullet",
+        "html": "EdgeObject",
+        "plain": "EdgeObject"
+      },
+      {
+        "type": "bullet",
+        "html": "FunctionObject",
+        "plain": "FunctionObject"
+      },
+      {
+        "type": "bullet",
+        "html": "MemoryObject",
+        "plain": "MemoryObject"
+      },
+      {
+        "type": "bullet",
+        "html": "LibraryObject",
+        "plain": "LibraryObject"
+      },
+      {
+        "type": "bullet",
+        "html": "InputObject",
+        "plain": "InputObject"
+      },
+      {
+        "type": "bullet",
+        "html": "OutputObject",
+        "plain": "OutputObject"
+      },
+      {
+        "type": "bullet",
+        "html": "ErrorObject",
+        "plain": "ErrorObject"
+      },
+      {
+        "type": "bullet",
+        "html": "TimelineObject",
+        "plain": "TimelineObject"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>STACK_PUSH ↓StackObject.push(    new ValueObject(20) )</code>",
+        "plain": "STACK_PUSH ↓StackObject.push(    new ValueObject(20) )"
+      }
+    ]
+  },
+  {
+    "id": "sec-46",
+    "number": 46,
+    "title": "46. 3D ANIMATION ENGINE",
+    "level": 1,
+    "category": "3D Graphics, Architecture & Polyglot",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>STACK_PUSH(20)START POSITION      ↓MOVE      ↓ROTATE      ↓SETTLE      ↓UPDATE STATE</code>",
+        "plain": "STACK_PUSH(20)START POSITION      ↓MOVE      ↓ROTATE      ↓SETTLE      ↓UPDATE STATE"
+      },
+      {
+        "type": "paragraph",
+        "html": "The animation engine receives events and produces deterministic state transitions.",
+        "plain": "The animation engine receives events and produces deterministic state transitions."
+      }
+    ]
+  },
+  {
+    "id": "sec-47",
+    "number": 47,
+    "title": "47. EVENT QUEUE",
+    "level": 1,
+    "category": "3D Graphics, Architecture & Polyglot",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Event 1 ↓Animation 1 ↓Event 2 ↓Animation 2 ↓Event 3 ↓Animation 3</code>",
+        "plain": "Event 1 ↓Animation 1 ↓Event 2 ↓Animation 2 ↓Event 3 ↓Animation 3"
+      },
+      {
+        "type": "paragraph",
+        "html": "High-frequency events can be grouped or aggregated.",
+        "plain": "High-frequency events can be grouped or aggregated."
+      }
+    ]
+  },
+  {
+    "id": "sec-48",
+    "number": 48,
+    "title": "48. LANGUAGE ARCHITECTURE",
+    "level": 1,
+    "category": "3D Graphics, Architecture & Polyglot",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Python   ↓Python Adapter   ↓Universal EventsJava   ↓Java Adapter   ↓Universal EventsFuture Language   ↓Language Adapter   ↓Universal Events</code>",
+        "plain": "Python   ↓Python Adapter   ↓Universal EventsJava   ↓Java Adapter   ↓Universal EventsFuture Language   ↓Language Adapter   ↓Universal Events"
+      }
+    ]
+  },
+  {
+    "id": "sec-49",
+    "number": 49,
+    "title": "49. JAVA SUPPORT",
+    "level": 1,
+    "category": "3D Graphics, Architecture & Polyglot",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Java Source ↓Java Parser / JVM Instrumentation ↓Execution Events ↓Universal Event Model ↓Vihanga 3D Engine</code>",
+        "plain": "Java Source ↓Java Parser / JVM Instrumentation ↓Execution Events ↓Universal Event Model ↓Vihanga 3D Engine"
+      },
+      {
+        "type": "paragraph",
+        "html": "Java should be added after the Python execution pipeline is stable.",
+        "plain": "Java should be added after the Python execution pipeline is stable."
+      }
+    ]
+  },
+  {
+    "id": "sec-50",
+    "number": 50,
+    "title": "50. LIVE SYNC",
+    "level": 1,
+    "category": "3D Graphics, Architecture & Polyglot",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>USER EDITS CODE      ↓DEBOUNCE      ↓VALIDATE      ↓ANALYSE      ↓SAFE PREVIEW EXECUTION      ↓UPDATE VISUALIZATION</code>",
+        "plain": "USER EDITS CODE      ↓DEBOUNCE      ↓VALIDATE      ↓ANALYSE      ↓SAFE PREVIEW EXECUTION      ↓UPDATE VISUALIZATION"
+      },
+      {
+        "type": "paragraph",
+        "html": "Do not execute unrestricted code on every keystroke. A debounce interval such as 300–700 ms can be used.",
+        "plain": "Do not execute unrestricted code on every keystroke. A debounce interval such as 300–700 ms can be used."
+      }
+    ]
+  },
+  {
+    "id": "sec-51",
+    "number": 51,
+    "title": "51. AI TUTORAI AVAILABILITY: AI Tutor is an optional assistance layer, not a dependency of execution or visualization.When a user's AI allowance is exhausted, Vihanga must show a clear non-blocking message such as “AI Tutor limit reached for now. Your code execution and 3D visualization are still available.” The user must still be able to run code, view 3D execution, inspect variables/output, and use non-AI features.AI requests should fail gracefully without interrupting an already-running execution session.",
+    "level": 1,
+    "category": "AI Tutor, Accounts & Storage",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "AI Tutor is a supporting feature that understands the current code, line, execution event, variables, output, visualization state, error, complexity, and DSA topic.",
+        "plain": "AI Tutor is a supporting feature that understands the current code, line, execution event, variables, output, visualization state, error, complexity, and DSA topic."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>Operation: STACK_POPBefore: [10,20]After: [10]</code>",
+        "plain": "Operation: STACK_POPBefore: [10,20]After: [10]"
+      },
+      {
+        "type": "paragraph",
+        "html": "Example explanation: 20 was the top element of the stack. The pop() operation removes the top element, so 20 was removed and the stack became [10].",
+        "plain": "Example explanation: 20 was the top element of the stack. The pop() operation removes the top element, so 20 was removed and the stack became [10]."
+      },
+      {
+        "type": "bullet",
+        "html": "Explain This Line",
+        "plain": "Explain This Line"
+      },
+      {
+        "type": "bullet",
+        "html": "Why Did This Happen?",
+        "plain": "Why Did This Happen?"
+      },
+      {
+        "type": "bullet",
+        "html": "Explain Visualization",
+        "plain": "Explain Visualization"
+      },
+      {
+        "type": "bullet",
+        "html": "Explain Complexity",
+        "plain": "Explain Complexity"
+      },
+      {
+        "type": "bullet",
+        "html": "Find My Error",
+        "plain": "Find My Error"
+      },
+      {
+        "type": "bullet",
+        "html": "Give Another Example",
+        "plain": "Give Another Example"
+      }
+    ]
+  },
+  {
+    "id": "sec-52",
+    "number": 52,
+    "title": "52. AI COST CONTROLFREE-USER LIMIT BEHAVIOR: AI usage limits must be enforced separately from the execution engine. Reaching the AI limit should disable or pause only AI Tutor requests, not core Vihanga functionality.Required controls: usage counters, per-user quotas, rate limits, context-size limits, caching where safe, model selection by task, request cancellation, and clear remaining/used allowance messaging.GRACEFUL DEGRADATION: If AI is unavailable because of quota, provider failure, or temporary outage, the UI remains usable and displays the relevant code, execution events, variables, output, errors, and 3D visualization without AI-generated explanations.",
+    "level": 1,
+    "category": "AI Tutor, Accounts & Storage",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>User asks question       ↓Relevant context selected       ↓AI API       ↓Answer</code>",
+        "plain": "User asks question       ↓Relevant context selected       ↓AI API       ↓Answer"
+      },
+      {
+        "type": "paragraph",
+        "html": "AI should not be called for every execution event. Use quotas, rate limits, and context minimization.",
+        "plain": "AI should not be called for every execution event. Use quotas, rate limits, and context minimization."
+      }
+    ]
+  },
+  {
+    "id": "sec-53",
+    "number": 53,
+    "title": "53. ACCOUNT SYSTEM",
+    "level": 1,
+    "category": "AI Tutor, Accounts & Storage",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>GUEST ↓Use Vihanga ↓Want to save ↓Sign In ↓Saved Data</code>",
+        "plain": "GUEST ↓Use Vihanga ↓Want to save ↓Sign In ↓Saved Data"
+      },
+      {
+        "type": "bullet",
+        "html": "Profile",
+        "plain": "Profile"
+      },
+      {
+        "type": "bullet",
+        "html": "Saved Programs",
+        "plain": "Saved Programs"
+      },
+      {
+        "type": "bullet",
+        "html": "Learning Progress",
+        "plain": "Learning Progress"
+      },
+      {
+        "type": "bullet",
+        "html": "Saved Visualizations",
+        "plain": "Saved Visualizations"
+      },
+      {
+        "type": "bullet",
+        "html": "AI Tutor History",
+        "plain": "AI Tutor History"
+      },
+      {
+        "type": "bullet",
+        "html": "Execution Summaries",
+        "plain": "Execution Summaries"
+      }
+    ]
+  },
+  {
+    "id": "sec-54",
+    "number": 54,
+    "title": "54. DATABASE ARCHITECTURE",
+    "level": 1,
+    "category": "AI Tutor, Accounts & Storage",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Recommended database: PostgreSQL, with Supabase as a possible backend platform.",
+        "plain": "Recommended database: PostgreSQL, with Supabase as a possible backend platform."
+      },
+      {
+        "type": "bullet",
+        "html": "users",
+        "plain": "users"
+      },
+      {
+        "type": "bullet",
+        "html": "saved_programs",
+        "plain": "saved_programs"
+      },
+      {
+        "type": "bullet",
+        "html": "code_sessions",
+        "plain": "code_sessions"
+      },
+      {
+        "type": "bullet",
+        "html": "execution_sessions",
+        "plain": "execution_sessions"
+      },
+      {
+        "type": "bullet",
+        "html": "execution_summaries",
+        "plain": "execution_summaries"
+      },
+      {
+        "type": "bullet",
+        "html": "saved_visualizations",
+        "plain": "saved_visualizations"
+      },
+      {
+        "type": "bullet",
+        "html": "dsa_topics",
+        "plain": "dsa_topics"
+      },
+      {
+        "type": "bullet",
+        "html": "learning_progress",
+        "plain": "learning_progress"
+      },
+      {
+        "type": "bullet",
+        "html": "chat_history",
+        "plain": "chat_history"
+      },
+      {
+        "type": "paragraph",
+        "html": "Execution events should normally remain temporary unless needed for saved replay or history.",
+        "plain": "Execution events should normally remain temporary unless needed for saved replay or history."
+      }
+    ]
+  },
+  {
+    "id": "sec-55",
+    "number": 55,
+    "title": "55. STORAGE PRINCIPLE",
+    "level": 1,
+    "category": "AI Tutor, Accounts & Storage",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Execution ↓Temporary Events ↓Visualization ↓Discard</code>",
+        "plain": "Execution ↓Temporary Events ↓Visualization ↓Discard"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>Execution ↓Events ↓Save Visualization ↓Persistent Storage</code>",
+        "plain": "Execution ↓Events ↓Save Visualization ↓Persistent Storage"
+      }
+    ]
+  },
+  {
+    "id": "sec-56",
+    "number": 56,
+    "title": "56. DSA LEARNING SYSTEM",
+    "level": 1,
+    "category": "Education, Accessibility & Positioning",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Topic ↓Simple Definition ↓Real-Life Example ↓Why It Exists ↓Example Code ↓Run ↓Automatic 3D Animation ↓Complexity ↓AI Tutor</code>",
+        "plain": "Topic ↓Simple Definition ↓Real-Life Example ↓Why It Exists ↓Example Code ↓Run ↓Automatic 3D Animation ↓Complexity ↓AI Tutor"
+      },
+      {
+        "type": "paragraph",
+        "html": "Example: A stack is like a pile of plates. You add and remove plates from the top. This is LIFO - Last In, First Out.",
+        "plain": "Example: A stack is like a pile of plates. You add and remove plates from the top. This is LIFO - Last In, First Out."
+      }
+    ]
+  },
+  {
+    "id": "sec-57",
+    "number": 57,
+    "title": "57. TEACHER MODE",
+    "level": 1,
+    "category": "Education, Accessibility & Positioning",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Teacher ↓Open Topic ↓Run Algorithm ↓Project Visualization ↓Pause / Resume ↓Change Input ↓Explain</code>",
+        "plain": "Teacher ↓Open Topic ↓Run Algorithm ↓Project Visualization ↓Pause / Resume ↓Change Input ↓Explain"
+      },
+      {
+        "type": "paragraph",
+        "html": "Future teacher features can include lessons, sharing, student progress, and assignments.",
+        "plain": "Future teacher features can include lessons, sharing, student progress, and assignments."
+      }
+    ]
+  },
+  {
+    "id": "sec-58",
+    "number": 58,
+    "title": "58. PRESENTATION MODE",
+    "level": 1,
+    "category": "Education, Accessibility & Positioning",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Full-screen visualization",
+        "plain": "Full-screen visualization"
+      },
+      {
+        "type": "bullet",
+        "html": "Large 3D objects",
+        "plain": "Large 3D objects"
+      },
+      {
+        "type": "bullet",
+        "html": "Large code text",
+        "plain": "Large code text"
+      },
+      {
+        "type": "bullet",
+        "html": "Pause",
+        "plain": "Pause"
+      },
+      {
+        "type": "bullet",
+        "html": "Speed control",
+        "plain": "Speed control"
+      },
+      {
+        "type": "bullet",
+        "html": "Timeline",
+        "plain": "Timeline"
+      },
+      {
+        "type": "bullet",
+        "html": "Current operation",
+        "plain": "Current operation"
+      },
+      {
+        "type": "bullet",
+        "html": "Variable display",
+        "plain": "Variable display"
+      }
+    ]
+  },
+  {
+    "id": "sec-59",
+    "number": 59,
+    "title": "59. ACCESSIBILITY",
+    "level": 1,
+    "category": "Education, Accessibility & Positioning",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Keyboard navigation",
+        "plain": "Keyboard navigation"
+      },
+      {
+        "type": "bullet",
+        "html": "High contrast",
+        "plain": "High contrast"
+      },
+      {
+        "type": "bullet",
+        "html": "Readable code",
+        "plain": "Readable code"
+      },
+      {
+        "type": "bullet",
+        "html": "Color-blind-safe indicators",
+        "plain": "Color-blind-safe indicators"
+      },
+      {
+        "type": "bullet",
+        "html": "Adjustable animation speed",
+        "plain": "Adjustable animation speed"
+      },
+      {
+        "type": "bullet",
+        "html": "Reduced motion",
+        "plain": "Reduced motion"
+      },
+      {
+        "type": "bullet",
+        "html": "Text descriptions",
+        "plain": "Text descriptions"
+      },
+      {
+        "type": "bullet",
+        "html": "2D fallback",
+        "plain": "2D fallback"
+      },
+      {
+        "type": "bullet",
+        "html": "Clear errors",
+        "plain": "Clear errors"
+      },
+      {
+        "type": "bullet",
+        "html": "Accessible controls",
+        "plain": "Accessible controls"
+      }
+    ]
+  },
+  {
+    "id": "sec-60",
+    "number": 60,
+    "title": "60. COMPETITIVE POSITIONING",
+    "level": 1,
+    "category": "Education, Accessibility & Positioning",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Student writes THEIR code        ↓Vihanga executes THEIR code        ↓Vihanga observes THEIR execution        ↓Vihanga creates a 3D representation        ↓Student watches THEIR program come alive</code>",
+        "plain": "Student writes THEIR code        ↓Vihanga executes THEIR code        ↓Vihanga observes THEIR execution        ↓Vihanga creates a 3D representation        ↓Student watches THEIR program come alive"
+      },
+      {
+        "type": "bullet",
+        "html": "Ease of understanding",
+        "plain": "Ease of understanding"
+      },
+      {
+        "type": "bullet",
+        "html": "Code-to-visualization workflow",
+        "plain": "Code-to-visualization workflow"
+      },
+      {
+        "type": "bullet",
+        "html": "Automaticity",
+        "plain": "Automaticity"
+      },
+      {
+        "type": "bullet",
+        "html": "3D interaction",
+        "plain": "3D interaction"
+      },
+      {
+        "type": "bullet",
+        "html": "Breadth of supported programs",
+        "plain": "Breadth of supported programs"
+      },
+      {
+        "type": "bullet",
+        "html": "Educational usefulness",
+        "plain": "Educational usefulness"
+      }
+    ]
+  },
+  {
+    "id": "sec-61",
+    "number": 61,
+    "title": "61. USER VALIDATIONVALIDATION STATUS: NOT YET EXECUTED. This section defines the protocol; it does not claim that the study has been completed.PHASE-1 GATE: Phase 2 development should not be treated as validated product development until the five-student pilot is run and the findings are recorded.Minimum pilot: 5 students who are representative of the intended beginner audience. Each student should complete the same short tasks using Vihanga's core flow: write/run code, observe automatic 3D execution, explain what happened, and answer a short comprehension/usefulness survey.Record: task completion, time to understand the execution, observed confusion points, qualitative feedback, and whether students can explain the program better after visualization.Decision rule: use the pilot findings to decide what to change in the core 3D experience before committing to the later phases. Do not fabricate success metrics; publish the actual results.",
+    "level": 1,
+    "category": "Education, Accessibility & Positioning",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Before building every advanced feature, validate the core experience.",
+        "plain": "Before building every advanced feature, validate the core experience."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>stack = []stack.append(10)stack.append(20)stack.pop()</code>",
+        "plain": "stack = []stack.append(10)stack.append(20)stack.pop()"
+      },
+      {
+        "type": "bullet",
+        "html": "Did you understand what happened?",
+        "plain": "Did you understand what happened?"
+      },
+      {
+        "type": "bullet",
+        "html": "Did the animation help?",
+        "plain": "Did the animation help?"
+      },
+      {
+        "type": "bullet",
+        "html": "Was it easier than reading the code?",
+        "plain": "Was it easier than reading the code?"
+      },
+      {
+        "type": "bullet",
+        "html": "Would you use this for DSA?",
+        "plain": "Would you use this for DSA?"
+      },
+      {
+        "type": "bullet",
+        "html": "What was confusing?",
+        "plain": "What was confusing?"
+      },
+      {
+        "type": "paragraph",
+        "html": "Test the first prototype with a small group of real students before committing to all advanced features.",
+        "plain": "Test the first prototype with a small group of real students before committing to all advanced features."
+      }
+    ]
+  },
+  {
+    "id": "sec-62",
+    "number": 62,
+    "title": "62. TESTING STRATEGY",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Unit Tests ↓Event Tests ↓Execution Tests ↓Visualization Tests ↓Animation Tests ↓Security Tests ↓Performance Tests ↓User Tests</code>",
+        "plain": "Unit Tests ↓Event Tests ↓Execution Tests ↓Visualization Tests ↓Animation Tests ↓Security Tests ↓Performance Tests ↓User Tests"
+      }
+    ]
+  },
+  {
+    "id": "sec-63",
+    "number": 63,
+    "title": "63. SECURITY TESTING",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Infinite loops",
+        "plain": "Infinite loops"
+      },
+      {
+        "type": "bullet",
+        "html": "Huge memory allocations",
+        "plain": "Huge memory allocations"
+      },
+      {
+        "type": "bullet",
+        "html": "Huge outputs",
+        "plain": "Huge outputs"
+      },
+      {
+        "type": "bullet",
+        "html": "Malicious imports",
+        "plain": "Malicious imports"
+      },
+      {
+        "type": "bullet",
+        "html": "Filesystem access",
+        "plain": "Filesystem access"
+      },
+      {
+        "type": "bullet",
+        "html": "Network access",
+        "plain": "Network access"
+      },
+      {
+        "type": "bullet",
+        "html": "Process spawning",
+        "plain": "Process spawning"
+      },
+      {
+        "type": "bullet",
+        "html": "Resource exhaustion",
+        "plain": "Resource exhaustion"
+      },
+      {
+        "type": "bullet",
+        "html": "Sandbox escape attempts",
+        "plain": "Sandbox escape attempts"
+      },
+      {
+        "type": "bullet",
+        "html": "Unexpected exceptions",
+        "plain": "Unexpected exceptions"
+      }
+    ]
+  },
+  {
+    "id": "sec-64",
+    "number": 64,
+    "title": "64. PERFORMANCE TESTING",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Execution Time",
+        "plain": "Execution Time"
+      },
+      {
+        "type": "bullet",
+        "html": "Event Generation Time",
+        "plain": "Event Generation Time"
+      },
+      {
+        "type": "bullet",
+        "html": "Event Count",
+        "plain": "Event Count"
+      },
+      {
+        "type": "bullet",
+        "html": "Rendering FPS",
+        "plain": "Rendering FPS"
+      },
+      {
+        "type": "bullet",
+        "html": "Memory Usage",
+        "plain": "Memory Usage"
+      },
+      {
+        "type": "bullet",
+        "html": "Animation Queue Size",
+        "plain": "Animation Queue Size"
+      },
+      {
+        "type": "bullet",
+        "html": "AI Response Time",
+        "plain": "AI Response Time"
+      }
+    ]
+  },
+  {
+    "id": "sec-65",
+    "number": 65,
+    "title": "65. RECOMMENDED TECHNOLOGY STACK",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": []
+  },
+  {
+    "id": "sec-sub-68",
+    "number": 68,
+    "title": "Frontend",
+    "level": 2,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "React",
+        "plain": "React"
+      },
+      {
+        "type": "bullet",
+        "html": "TypeScript",
+        "plain": "TypeScript"
+      },
+      {
+        "type": "bullet",
+        "html": "Three.js",
+        "plain": "Three.js"
+      },
+      {
+        "type": "bullet",
+        "html": "React Three Fiber",
+        "plain": "React Three Fiber"
+      },
+      {
+        "type": "bullet",
+        "html": "Drei",
+        "plain": "Drei"
+      },
+      {
+        "type": "bullet",
+        "html": "Monaco Editor",
+        "plain": "Monaco Editor"
+      },
+      {
+        "type": "bullet",
+        "html": "Framer Motion",
+        "plain": "Framer Motion"
+      },
+      {
+        "type": "bullet",
+        "html": "Recharts",
+        "plain": "Recharts"
+      },
+      {
+        "type": "bullet",
+        "html": "Lucide",
+        "plain": "Lucide"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-69",
+    "number": 69,
+    "title": "Backend",
+    "level": 2,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Recommended initial backend: Python + FastAPI. Node.js is an alternative.",
+        "plain": "Recommended initial backend: Python + FastAPI. Node.js is an alternative."
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-70",
+    "number": 70,
+    "title": "Database",
+    "level": 2,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "PostgreSQL / Supabase",
+        "plain": "PostgreSQL / Supabase"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-71",
+    "number": 71,
+    "title": "Execution",
+    "level": 2,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Python",
+        "plain": "Python"
+      },
+      {
+        "type": "bullet",
+        "html": "AST",
+        "plain": "AST"
+      },
+      {
+        "type": "bullet",
+        "html": "sys.settrace()",
+        "plain": "sys.settrace()"
+      },
+      {
+        "type": "bullet",
+        "html": "Subprocess",
+        "plain": "Subprocess"
+      },
+      {
+        "type": "bullet",
+        "html": "Container/Sandbox",
+        "plain": "Container/Sandbox"
+      }
+    ]
+  },
+  {
+    "id": "sec-66",
+    "number": 66,
+    "title": "66. SYSTEM ARCHITECTURE",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>                         VIHANGA                            │                            ▼                       USER CODE                            │                            ▼                 LANGUAGE ANALYSIS                            │                ┌───────────┴───────────┐                ▼                       ▼              AST                 RUNTIME TRACE                │                       │                └───────────┬───────────┘                            ▼                   SEMANTIC ANALYSIS                            │                            ▼                   EXECUTION EVENTS                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼        Specialized       Generic        Library        Operations        Operations     Operations             │              │              │             └──────────────┼──────────────┘                            ▼                 UNIVERSAL EVENT MODEL                            │                            ▼                 UNIVERSAL 3D ENGINE                            │            ┌───────────────┼───────────────┐            ▼               ▼               ▼        3D Objects       3D Memory      3D Functions            │               │               │            └───────────────┼───────────────┘                            ▼                    ANIMATION ENGINE                            │                            ▼                  CODE / 3D SYNCHRONIZATION                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼          Timeline       Variables       Output                            │                            ▼                        AI TUTOR</code>",
+        "plain": "VIHANGA                            │                            ▼                       USER CODE                            │                            ▼                 LANGUAGE ANALYSIS                            │                ┌───────────┴───────────┐                ▼                       ▼              AST                 RUNTIME TRACE                │                       │                └───────────┬───────────┘                            ▼                   SEMANTIC ANALYSIS                            │                            ▼                   EXECUTION EVENTS                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼        Specialized       Generic        Library        Operations        Operations     Operations             │              │              │             └──────────────┼──────────────┘                            ▼                 UNIVERSAL EVENT MODEL                            │                            ▼                 UNIVERSAL 3D ENGINE                            │            ┌───────────────┼───────────────┐            ▼               ▼               ▼        3D Objects       3D Memory      3D Functions            │               │               │            └───────────────┼───────────────┘                            ▼                    ANIMATION ENGINE                            │                            ▼                  CODE / 3D SYNCHRONIZATION                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼          Timeline       Variables       Output                            │                            ▼                        AI TUTOR"
+      }
+    ]
+  },
+  {
+    "id": "sec-67",
+    "number": 67,
+    "title": "67. PROJECT FOLDER STRUCTURE",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>vihanga/│├── frontend/│   ├── components/│   ├── pages/│   ├── editor/│   ├── visualization/│   ├── animation/│   ├── timeline/│   └── tutor/│├── backend/│   ├── api/│   ├── execution/│   ├── tracing/│   ├── ast/│   ├── events/│   ├── sandbox/│   ├── analysis/│   └── libraries/│├── visualizers/│   ├── arrays/│   ├── stacks/│   ├── queues/│   ├── linkedlists/│   ├── trees/│   ├── graphs/│   ├── functions/│   ├── memory/│   └── generic/│└── database/    ├── schema/    └── migrations/</code>",
+        "plain": "vihanga/│├── frontend/│   ├── components/│   ├── pages/│   ├── editor/│   ├── visualization/│   ├── animation/│   ├── timeline/│   └── tutor/│├── backend/│   ├── api/│   ├── execution/│   ├── tracing/│   ├── ast/│   ├── events/│   ├── sandbox/│   ├── analysis/│   └── libraries/│├── visualizers/│   ├── arrays/│   ├── stacks/│   ├── queues/│   ├── linkedlists/│   ├── trees/│   ├── graphs/│   ├── functions/│   ├── memory/│   └── generic/│└── database/    ├── schema/    └── migrations/"
+      }
+    ]
+  },
+  {
+    "id": "sec-68",
+    "number": 68,
+    "title": "68. API FLOW",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "code",
+        "html": "<code>POST /executeRequest:{    &quot;language&quot;: &quot;python&quot;,    &quot;code&quot;: &quot;stack.append(10)&quot;}</code>",
+        "plain": "POST /executeRequest:{    \"language\": \"python\",    \"code\": \"stack.append(10)\"}"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>Receive Code ↓Validate ↓Sandbox ↓Execute ↓Generate Events ↓Return Events</code>",
+        "plain": "Receive Code ↓Validate ↓Sandbox ↓Execute ↓Generate Events ↓Return Events"
+      },
+      {
+        "type": "code",
+        "html": "<code>{  &quot;status&quot;: &quot;success&quot;,  &quot;events&quot;: [    {      &quot;type&quot;: &quot;STACK_PUSH&quot;,      &quot;line&quot;: 2,      &quot;data&quot;: {        &quot;value&quot;: 10      }    }  ],  &quot;output&quot;: &quot;&quot;,  &quot;metrics&quot;: {}}</code>",
+        "plain": "{  \"status\": \"success\",  \"events\": [    {      \"type\": \"STACK_PUSH\",      \"line\": 2,      \"data\": {        \"value\": 10      }    }  ],  \"output\": \"\",  \"metrics\": {}}"
+      }
+    ]
+  },
+  {
+    "id": "sec-69",
+    "number": 69,
+    "title": "69. END-TO-END EXAMPLE",
+    "level": 1,
+    "category": "Testing, Tech Stack & System Architecture",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>stack = []stack.append(10)stack.append(20)stack.pop()print(stack)</code>",
+        "plain": "stack = []stack.append(10)stack.append(20)stack.pop()print(stack)"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>1. Parse code2. Analyse AST3. Start sandbox4. Trace execution5. Detect stack creation6. Detect append(10)7. Detect append(20)8. Detect pop()9. Detect print()10. Generate events</code>",
+        "plain": "1. Parse code2. Analyse AST3. Start sandbox4. Trace execution5. Detect stack creation6. Detect append(10)7. Detect append(20)8. Detect pop()9. Detect print()10. Generate events"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>STACK_CREATESTACK_PUSH(10)STACK_PUSH(20)STACK_POP(20)OUTPUT([10])</code>",
+        "plain": "STACK_CREATESTACK_PUSH(10)STACK_PUSH(20)STACK_POP(20)OUTPUT([10])"
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>EMPTY STACK     ↓10 ENTERS     ↓20 ENTERS     ↓20 LEAVES     ↓STACK = [10]</code>",
+        "plain": "EMPTY STACK     ↓10 ENTERS     ↓20 ENTERS     ↓20 LEAVES     ↓STACK = [10]"
+      }
+    ]
+  },
+  {
+    "id": "sec-70",
+    "number": 70,
+    "title": "70. WHAT IF I CHANGE THIS?",
+    "level": 1,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>target = 50</code>",
+        "plain": "target = 50"
+      },
+      {
+        "type": "paragraph",
+        "html": "If the user changes the value to 90, Vihanga re-analyses and re-executes the program, generating a new event stream and new 3D animation.",
+        "plain": "If the user changes the value to 90, Vihanga re-analyses and re-executes the program, generating a new event stream and new 3D animation."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>CODE CHANGE ↓RE-ANALYSE ↓RE-EXECUTE ↓NEW EVENTS ↓NEW 3D ANIMATION</code>",
+        "plain": "CODE CHANGE ↓RE-ANALYSE ↓RE-EXECUTE ↓NEW EVENTS ↓NEW 3D ANIMATION"
+      }
+    ]
+  },
+  {
+    "id": "sec-71",
+    "number": 71,
+    "title": "71. EXECUTION EVENT LIMITS",
+    "level": 1,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Maximum execution time",
+        "plain": "Maximum execution time"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum execution steps",
+        "plain": "Maximum execution steps"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum event count",
+        "plain": "Maximum event count"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum memory",
+        "plain": "Maximum memory"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum output",
+        "plain": "Maximum output"
+      },
+      {
+        "type": "bullet",
+        "html": "Maximum animation events",
+        "plain": "Maximum animation events"
+      },
+      {
+        "type": "paragraph",
+        "html": "For example, while True: pass must not run forever. The sandbox terminates execution after the configured limit.",
+        "plain": "For example, while True: pass must not run forever. The sandbox terminates execution after the configured limit."
+      }
+    ]
+  },
+  {
+    "id": "sec-72",
+    "number": 72,
+    "title": "72. UNSUPPORTED / UNEXPECTED LIBRARIES",
+    "level": 1,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Library Call ↓Runtime Observation ↓Generic 3D Module ↓Inputs ↓Processing ↓Output</code>",
+        "plain": "Library Call ↓Runtime Observation ↓Generic 3D Module ↓Inputs ↓Processing ↓Output"
+      },
+      {
+        "type": "paragraph",
+        "html": "Vihanga should not pretend to know internal details that it did not actually observe.",
+        "plain": "Vihanga should not pretend to know internal details that it did not actually observe."
+      }
+    ]
+  },
+  {
+    "id": "sec-73",
+    "number": 73,
+    "title": "73. MVP",
+    "level": 1,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "The MVP should prove the central technology.",
+        "plain": "The MVP should prove the central technology."
+      },
+      {
+        "type": "bullet",
+        "html": "Initial language: Python",
+        "plain": "Initial language: Python"
+      },
+      {
+        "type": "bullet",
+        "html": "Core pipeline: Python → AST → tracing → events → 3D",
+        "plain": "Core pipeline: Python → AST → tracing → events → 3D"
+      },
+      {
+        "type": "bullet",
+        "html": "Variables",
+        "plain": "Variables"
+      },
+      {
+        "type": "bullet",
+        "html": "Lists",
+        "plain": "Lists"
+      },
+      {
+        "type": "bullet",
+        "html": "Arrays",
+        "plain": "Arrays"
+      },
+      {
+        "type": "bullet",
+        "html": "Stack",
+        "plain": "Stack"
+      },
+      {
+        "type": "bullet",
+        "html": "Queue",
+        "plain": "Queue"
+      },
+      {
+        "type": "bullet",
+        "html": "Functions",
+        "plain": "Functions"
+      },
+      {
+        "type": "bullet",
+        "html": "Loops",
+        "plain": "Loops"
+      },
+      {
+        "type": "bullet",
+        "html": "Conditions",
+        "plain": "Conditions"
+      },
+      {
+        "type": "bullet",
+        "html": "Basic sorting",
+        "plain": "Basic sorting"
+      },
+      {
+        "type": "bullet",
+        "html": "Searching",
+        "plain": "Searching"
+      },
+      {
+        "type": "bullet",
+        "html": "Core UI: Code Editor, 3D World, Run, Pause, Restart, Speed, Timeline, Variables, Output",
+        "plain": "Core UI: Code Editor, 3D World, Run, Pause, Restart, Speed, Timeline, Variables, Output"
+      },
+      {
+        "type": "paragraph",
+        "html": "MVP objective: User Code → Real Execution → Execution Events → Automatic 3D Visualization.",
+        "plain": "MVP objective: User Code → Real Execution → Execution Events → Automatic 3D Visualization."
+      }
+    ]
+  },
+  {
+    "id": "sec-74",
+    "number": 74,
+    "title": "74. DEVELOPMENT PHASES",
+    "level": 1,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": []
+  },
+  {
+    "id": "sec-sub-81",
+    "number": 81,
+    "title": "Phase 1 - Proof of Concept",
+    "level": 2,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Python ↓sys.settrace() ↓Execution events ↓Simple 3D objects</code>",
+        "plain": "Python ↓sys.settrace() ↓Execution events ↓Simple 3D objects"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-82",
+    "number": 82,
+    "title": "Phase 2 - Core Visualization",
+    "level": 2,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Variables",
+        "plain": "Variables"
+      },
+      {
+        "type": "bullet",
+        "html": "Lists",
+        "plain": "Lists"
+      },
+      {
+        "type": "bullet",
+        "html": "Stack",
+        "plain": "Stack"
+      },
+      {
+        "type": "bullet",
+        "html": "Queue",
+        "plain": "Queue"
+      },
+      {
+        "type": "bullet",
+        "html": "Loops",
+        "plain": "Loops"
+      },
+      {
+        "type": "bullet",
+        "html": "Conditions",
+        "plain": "Conditions"
+      },
+      {
+        "type": "bullet",
+        "html": "Functions",
+        "plain": "Functions"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-83",
+    "number": 83,
+    "title": "Phase 3 - DSA",
+    "level": 2,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Searching",
+        "plain": "Searching"
+      },
+      {
+        "type": "bullet",
+        "html": "Sorting",
+        "plain": "Sorting"
+      },
+      {
+        "type": "bullet",
+        "html": "Linked List",
+        "plain": "Linked List"
+      },
+      {
+        "type": "bullet",
+        "html": "Trees",
+        "plain": "Trees"
+      },
+      {
+        "type": "bullet",
+        "html": "Graphs",
+        "plain": "Graphs"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-84",
+    "number": 84,
+    "title": "Phase 4 - Generic 3D",
+    "level": 2,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Generic functions",
+        "plain": "Generic functions"
+      },
+      {
+        "type": "bullet",
+        "html": "Objects",
+        "plain": "Objects"
+      },
+      {
+        "type": "bullet",
+        "html": "Library calls",
+        "plain": "Library calls"
+      },
+      {
+        "type": "bullet",
+        "html": "Unknown operations",
+        "plain": "Unknown operations"
+      },
+      {
+        "type": "bullet",
+        "html": "Generic modules",
+        "plain": "Generic modules"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-85",
+    "number": 85,
+    "title": "Phase 5 - Libraries",
+    "level": 2,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "NumPy",
+        "plain": "NumPy"
+      },
+      {
+        "type": "bullet",
+        "html": "SciPy",
+        "plain": "SciPy"
+      },
+      {
+        "type": "bullet",
+        "html": "Pandas",
+        "plain": "Pandas"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-86",
+    "number": 86,
+    "title": "Phase 6 - Security",
+    "level": 2,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Sandbox",
+        "plain": "Sandbox"
+      },
+      {
+        "type": "bullet",
+        "html": "Resource limits",
+        "plain": "Resource limits"
+      },
+      {
+        "type": "bullet",
+        "html": "Filesystem restrictions",
+        "plain": "Filesystem restrictions"
+      },
+      {
+        "type": "bullet",
+        "html": "Network restrictions",
+        "plain": "Network restrictions"
+      },
+      {
+        "type": "bullet",
+        "html": "Process isolation",
+        "plain": "Process isolation"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-87",
+    "number": 87,
+    "title": "Phase 7 - AI Tutor",
+    "level": 2,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Add context-aware explanations.",
+        "plain": "Add context-aware explanations."
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-88",
+    "number": 88,
+    "title": "Phase 8 - Accounts",
+    "level": 2,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Login",
+        "plain": "Login"
+      },
+      {
+        "type": "bullet",
+        "html": "Saved programs",
+        "plain": "Saved programs"
+      },
+      {
+        "type": "bullet",
+        "html": "History",
+        "plain": "History"
+      },
+      {
+        "type": "bullet",
+        "html": "Progress",
+        "plain": "Progress"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-89",
+    "number": 89,
+    "title": "Phase 9 - Java",
+    "level": 2,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Implement the Java adapter.",
+        "plain": "Implement the Java adapter."
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-90",
+    "number": 90,
+    "title": "Phase 10 - Education Platform",
+    "level": 2,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Teacher mode",
+        "plain": "Teacher mode"
+      },
+      {
+        "type": "bullet",
+        "html": "Presentation mode",
+        "plain": "Presentation mode"
+      },
+      {
+        "type": "bullet",
+        "html": "Lessons",
+        "plain": "Lessons"
+      },
+      {
+        "type": "bullet",
+        "html": "Classroom features",
+        "plain": "Classroom features"
+      },
+      {
+        "type": "bullet",
+        "html": "Student progress",
+        "plain": "Student progress"
+      }
+    ]
+  },
+  {
+    "id": "sec-75",
+    "number": 75,
+    "title": "75. FUTURE EXTENSIONS",
+    "level": 1,
+    "category": "Interactive Sandbox & 10-Phase Roadmap",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "NumPy",
+        "plain": "NumPy"
+      },
+      {
+        "type": "bullet",
+        "html": "SciPy",
+        "plain": "SciPy"
+      },
+      {
+        "type": "bullet",
+        "html": "Pandas",
+        "plain": "Pandas"
+      },
+      {
+        "type": "bullet",
+        "html": "Matplotlib",
+        "plain": "Matplotlib"
+      },
+      {
+        "type": "bullet",
+        "html": "TensorFlow",
+        "plain": "TensorFlow"
+      },
+      {
+        "type": "bullet",
+        "html": "PyTorch",
+        "plain": "PyTorch"
+      },
+      {
+        "type": "bullet",
+        "html": "Scikit-learn",
+        "plain": "Scikit-learn"
+      },
+      {
+        "type": "bullet",
+        "html": "Machine Learning",
+        "plain": "Machine Learning"
+      },
+      {
+        "type": "bullet",
+        "html": "Data Science",
+        "plain": "Data Science"
+      },
+      {
+        "type": "bullet",
+        "html": "Java",
+        "plain": "Java"
+      },
+      {
+        "type": "bullet",
+        "html": "C++",
+        "plain": "C++"
+      },
+      {
+        "type": "bullet",
+        "html": "JavaScript",
+        "plain": "JavaScript"
+      }
+    ]
+  },
+  {
+    "id": "sec-76",
+    "number": 76,
+    "title": "76. BUSINESS MODELSTATUS: DEFERRED / TBD. No pricing, revenue targets, or financial projections are claimed yet. This is intentionally deferred until user validation, classroom feedback, infrastructure measurements, and AI/execution costs are known.Inputs required before deciding: validated user demand, execution cost per session, 3D hosting cost, AI Tutor cost, expected student/teacher usage, institutional requirements, and competitor positioning.Possible models may be evaluated later (for example, free educational core, student premium features, or institution/classroom plans), but the document does not rank or commit to one until evidence is available.",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": []
+  },
+  {
+    "id": "sec-sub-93",
+    "number": 93,
+    "title": "Free",
+    "level": 2,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Guest Mode",
+        "plain": "Guest Mode"
+      },
+      {
+        "type": "bullet",
+        "html": "Basic Execution",
+        "plain": "Basic Execution"
+      },
+      {
+        "type": "bullet",
+        "html": "Basic 3D",
+        "plain": "Basic 3D"
+      },
+      {
+        "type": "bullet",
+        "html": "Basic DSA",
+        "plain": "Basic DSA"
+      },
+      {
+        "type": "bullet",
+        "html": "Limited AI",
+        "plain": "Limited AI"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-94",
+    "number": 94,
+    "title": "Student / Pro",
+    "level": 2,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Higher execution limits",
+        "plain": "Higher execution limits"
+      },
+      {
+        "type": "bullet",
+        "html": "More saved programs",
+        "plain": "More saved programs"
+      },
+      {
+        "type": "bullet",
+        "html": "Advanced 3D",
+        "plain": "Advanced 3D"
+      },
+      {
+        "type": "bullet",
+        "html": "Advanced DSA",
+        "plain": "Advanced DSA"
+      },
+      {
+        "type": "bullet",
+        "html": "More AI Tutor usage",
+        "plain": "More AI Tutor usage"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-95",
+    "number": 95,
+    "title": "Education",
+    "level": 2,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Teacher Mode",
+        "plain": "Teacher Mode"
+      },
+      {
+        "type": "bullet",
+        "html": "Presentation Mode",
+        "plain": "Presentation Mode"
+      },
+      {
+        "type": "bullet",
+        "html": "Classrooms",
+        "plain": "Classrooms"
+      },
+      {
+        "type": "bullet",
+        "html": "Assignments",
+        "plain": "Assignments"
+      },
+      {
+        "type": "bullet",
+        "html": "Progress",
+        "plain": "Progress"
+      },
+      {
+        "type": "bullet",
+        "html": "Analytics",
+        "plain": "Analytics"
+      },
+      {
+        "type": "bullet",
+        "html": "Shared Visualizations",
+        "plain": "Shared Visualizations"
+      },
+      {
+        "type": "paragraph",
+        "html": "Pricing should be decided after real execution, AI, and infrastructure costs are measured.",
+        "plain": "Pricing should be decided after real execution, AI, and infrastructure costs are measured."
+      }
+    ]
+  },
+  {
+    "id": "sec-77",
+    "number": 77,
+    "title": "77. MAJOR RISKS",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Universal visualization is extremely broad → use semantic visualization, generic visualization, and incremental adapters.",
+        "plain": "Universal visualization is extremely broad → use semantic visualization, generic visualization, and incremental adapters."
+      },
+      {
+        "type": "bullet",
+        "html": "Secure arbitrary code execution → use established sandbox/container technologies and strict resource limits.",
+        "plain": "Secure arbitrary code execution → use established sandbox/container technologies and strict resource limits."
+      },
+      {
+        "type": "bullet",
+        "html": "Huge event streams → use aggregation, event limits, and adaptive visualization.",
+        "plain": "Huge event streams → use aggregation, event limits, and adaptive visualization."
+      },
+      {
+        "type": "bullet",
+        "html": "3D performance → use adaptive rendering and optimized object management.",
+        "plain": "3D performance → use adaptive rendering and optimized object management."
+      },
+      {
+        "type": "bullet",
+        "html": "AI cost → use on-demand AI, quotas, and context minimization.",
+        "plain": "AI cost → use on-demand AI, quotas, and context minimization."
+      },
+      {
+        "type": "bullet",
+        "html": "Building too much too early → validate the core execution-to-3D experience first.",
+        "plain": "Building too much too early → validate the core execution-to-3D experience first."
+      }
+    ]
+  },
+  {
+    "id": "sec-78",
+    "number": 78,
+    "title": "78. WHAT VIHANGA SHOULD NOT CLAIM",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Do not claim that Vihanga can perfectly visualize every internal operation of every Python library.",
+        "plain": "Do not claim that Vihanga can perfectly visualize every internal operation of every Python library."
+      },
+      {
+        "type": "paragraph",
+        "html": "Recommended wording: “Vihanga provides automatic 3D representations of program execution, with specialized visualizations for supported operations and generic 3D representations for operations that do not yet have a specialized visual model.”",
+        "plain": "Recommended wording: “Vihanga provides automatic 3D representations of program execution, with specialized visualizations for supported operations and generic 3D representations for operations that do not yet have a specialized visual model.”"
+      }
+    ]
+  },
+  {
+    "id": "sec-79",
+    "number": 79,
+    "title": "79. THE CENTRAL TECHNICAL IDEA",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>Python ↓Execution ↓Universal Events ↓Visualization</code>",
+        "plain": "Python ↓Execution ↓Universal Events ↓Visualization"
+      },
+      {
+        "type": "paragraph",
+        "html": "Never couple Python syntax directly to the 3D renderer. This separation allows Python, Java, NumPy, SciPy, Pandas, and future languages to eventually use the same visualization engine.",
+        "plain": "Never couple Python syntax directly to the 3D renderer. This separation allows Python, Java, NumPy, SciPy, Pandas, and future languages to eventually use the same visualization engine."
+      }
+    ]
+  },
+  {
+    "id": "sec-80",
+    "number": 80,
+    "title": "80. FINAL ARCHITECTURE",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "<code>                         VIHANGA                            │                            ▼                       USER CODE                            │                            ▼                 LANGUAGE ANALYSIS                            │                ┌───────────┴───────────┐                ▼                       ▼              AST                 RUNTIME TRACE                │                       │                └───────────┬───────────┘                            ▼                   SEMANTIC ANALYSIS                            │                            ▼                   EXECUTION EVENTS                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼        Specialized       Generic        Library        Operations        Operations     Operations             │              │              │             └──────────────┼──────────────┘                            ▼                 UNIVERSAL EVENT MODEL                            │                            ▼                 UNIVERSAL 3D ENGINE                            │            ┌───────────────┼───────────────┐            ▼               ▼               ▼        3D Objects       3D Memory      3D Functions            │               │               │            └───────────────┼───────────────┘                            ▼                    ANIMATION ENGINE                            │                            ▼                  CODE / 3D SYNCHRONIZATION                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼          Timeline       Variables       Output                            │                            ▼                        AI TUTOR</code>",
+        "plain": "VIHANGA                            │                            ▼                       USER CODE                            │                            ▼                 LANGUAGE ANALYSIS                            │                ┌───────────┴───────────┐                ▼                       ▼              AST                 RUNTIME TRACE                │                       │                └───────────┬───────────┘                            ▼                   SEMANTIC ANALYSIS                            │                            ▼                   EXECUTION EVENTS                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼        Specialized       Generic        Library        Operations        Operations     Operations             │              │              │             └──────────────┼──────────────┘                            ▼                 UNIVERSAL EVENT MODEL                            │                            ▼                 UNIVERSAL 3D ENGINE                            │            ┌───────────────┼───────────────┐            ▼               ▼               ▼        3D Objects       3D Memory      3D Functions            │               │               │            └───────────────┼───────────────┘                            ▼                    ANIMATION ENGINE                            │                            ▼                  CODE / 3D SYNCHRONIZATION                            │             ┌──────────────┼──────────────┐             ▼              ▼              ▼          Timeline       Variables       Output                            │                            ▼                        AI TUTOR"
+      }
+    ]
+  },
+  {
+    "id": "sec-81",
+    "number": 81,
+    "title": "81. FINAL DEMONSTRATION",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Open Vihanga.",
+        "plain": "Open Vihanga."
+      },
+      {
+        "type": "bullet",
+        "html": "Select Python.",
+        "plain": "Select Python."
+      },
+      {
+        "type": "bullet",
+        "html": "Write a simple stack program.",
+        "plain": "Write a simple stack program."
+      },
+      {
+        "type": "bullet",
+        "html": "Click Run.",
+        "plain": "Click Run."
+      },
+      {
+        "type": "bullet",
+        "html": "Vihanga parses, executes, traces, generates events, and creates 3D objects.",
+        "plain": "Vihanga parses, executes, traces, generates events, and creates 3D objects."
+      },
+      {
+        "type": "bullet",
+        "html": "Watch the stack animate automatically.",
+        "plain": "Watch the stack animate automatically."
+      },
+      {
+        "type": "bullet",
+        "html": "Observe code highlighting, variables, timeline, and output.",
+        "plain": "Observe code highlighting, variables, timeline, and output."
+      },
+      {
+        "type": "bullet",
+        "html": "Ask the AI Tutor why an element disappeared.",
+        "plain": "Ask the AI Tutor why an element disappeared."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>stack = []stack.append(10)stack.append(20)stack.pop()print(stack)</code>",
+        "plain": "stack = []stack.append(10)stack.append(20)stack.pop()print(stack)"
+      }
+    ]
+  },
+  {
+    "id": "sec-82",
+    "number": 82,
+    "title": "82. FINAL PRODUCT STATEMENT",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga is a universal 3D code execution and visualization platform that transforms real program execution into an interactive 3D world.",
+        "plain": "Vihanga is a universal 3D code execution and visualization platform that transforms real program execution into an interactive 3D world."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>WHAT THE USER WROTE        ↓WHAT THE COMPUTER EXECUTED        ↓WHAT HAPPENED DURING EXECUTION        ↓HOW PROGRAM STATE CHANGED        ↓HOW THAT CHANGE APPEARS IN 3D</code>",
+        "plain": "WHAT THE USER WROTE        ↓WHAT THE COMPUTER EXECUTED        ↓WHAT HAPPENED DURING EXECUTION        ↓HOW PROGRAM STATE CHANGED        ↓HOW THAT CHANGE APPEARS IN 3D"
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>WRITE CODE.RUN IT.WATCH THE COMPUTER DO IT.</strong>",
+        "plain": "WRITE CODE.RUN IT.WATCH THE COMPUTER DO IT."
+      }
+    ]
+  },
+  {
+    "id": "sec-83",
+    "number": 83,
+    "title": "83. DEVELOPMENT COMMANDMENT",
+    "level": 1,
+    "category": "Business Model, Risks & Commandments",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Never create a visual animation that claims to represent an operation unless it is connected to actual execution information.",
+        "plain": "Never create a visual animation that claims to represent an operation unless it is connected to actual execution information."
+      },
+      {
+        "type": "paragraph",
+        "html": "Never let an unsupported operation destroy the visualization experience. Represent it generically in 3D whenever possible.",
+        "plain": "Never let an unsupported operation destroy the visualization experience. Represent it generically in 3D whenever possible."
+      },
+      {
+        "type": "paragraph",
+        "html": "<code>KNOWN→ Specialized 3DPARTIALLY KNOWN→ Partially specialized + generic 3DUNKNOWN→ Generic 3DINVALID→ 3D error explanationUNSAFE→ Safe execution termination + 3D error state</code>",
+        "plain": "KNOWN→ Specialized 3DPARTIALLY KNOWN→ Partially specialized + generic 3DUNKNOWN→ Generic 3DINVALID→ 3D error explanationUNSAFE→ Safe execution termination + 3D error state"
+      }
+    ]
+  },
+  {
+    "id": "sec-84",
+    "number": 84,
+    "title": "84. COMPLETE LIMITATIONS, MITIGATIONS & ENGINEERING RESPONSES",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "This section documents the major technical, product, security, scalability, visualization, library, AI, and adoption limitations of Vihanga and the engineering mechanisms used to overcome, contain, or honestly represent each limitation.",
+        "plain": "This section documents the major technical, product, security, scalability, visualization, library, AI, and adoption limitations of Vihanga and the engineering mechanisms used to overcome, contain, or honestly represent each limitation."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Limitation / Challenge",
+            "How Vihanga Overcomes or Controls It"
+          ],
+          [
+            "Arbitrary Python code",
+            "AST analysis, controlled execution, runtime instrumentation, and sandbox isolation."
+          ],
+          [
+            "Infinite loops",
+            "CPU/time limits, loop/event quotas, watchdog termination, and a clear timeout state."
+          ],
+          [
+            "Dangerous code",
+            "Sandboxed subprocess/container, restricted filesystem/network/process access, and resource quotas."
+          ],
+          [
+            "Huge programs",
+            "Execution budgets, event limits, summarization, adaptive visualization, and cancellation."
+          ],
+          [
+            "Too many execution events",
+            "Event batching, compression, sampling where safe, and timeline aggregation."
+          ],
+          [
+            "Very large arrays",
+            "Instancing, grouping, aggregation, pagination, and level-of-detail visualization."
+          ],
+          [
+            "Too many 3D objects",
+            "Object pooling, instancing, level-of-detail rendering, and maximum scene-object budgets."
+          ],
+          [
+            "Low-end devices",
+            "Adaptive quality, reduced geometry, lower animation complexity, and optional rendering simplification."
+          ],
+          [
+            "3D performance",
+            "Three.js/WebGL/WebGPU-compatible architecture, efficient scene graphs, instancing, and lazy creation."
+          ],
+          [
+            "Unknown Python libraries",
+            "Generic 3D module/function visualization using observable inputs, calls, state, and outputs."
+          ],
+          [
+            "SciPy",
+            "Dedicated adapters for important functions plus a generic fallback for unsupported functions."
+          ],
+          [
+            "NumPy",
+            "Array/matrix-aware adapters with generic operation fallback."
+          ],
+          [
+            "Pandas",
+            "DataFrame/Series-aware adapters with aggregation for large datasets."
+          ],
+          [
+            "TensorFlow/PyTorch",
+            "Tensor/model-operation adapters where supported and generic module visualization otherwise."
+          ],
+          [
+            "Native C/C++/Fortran internals",
+            "Visualize the observable library call and its inputs/outputs; do not claim hidden instruction-level visibility."
+          ],
+          [
+            "Unsupported visualization",
+            "Never silently rewrite user code. Represent the operation generically in 3D and explain the abstraction level."
+          ],
+          [
+            "Different programming languages",
+            "Language-specific parsers/instrumentation mapped into one common intermediate representation and event model."
+          ],
+          [
+            "Code-line synchronization",
+            "Execution events retain source file, line, column, and operation metadata."
+          ],
+          [
+            "Fast operations",
+            "Meaningful minimum animation durations while preserving the true event ordering."
+          ],
+          [
+            "Slow operations",
+            "Progress/state events, pause/cancel controls, and timeline feedback."
+          ],
+          [
+            "Recursion",
+            "3D call-stack frames that are created on call and removed on return."
+          ],
+          [
+            "Functions",
+            "Function-call and return events drive 3D stack-frame animation."
+          ],
+          [
+            "Memory visualization",
+            "Stack/heap/object/reference events drive 3D memory representations."
+          ],
+          [
+            "Object references",
+            "Reference events create and update 3D links/arrows between objects."
+          ],
+          [
+            "Errors",
+            "Parse before execution, catch runtime failures, map them to source locations, and explain Where → What → Why → Fix."
+          ],
+          [
+            "Complexity accuracy",
+            "Separate measured runtime counters from theoretical Big-O analysis; runtime counts never masquerade as proof of Big-O."
+          ],
+          [
+            "AI hallucination",
+            "AI Tutor receives grounded context from code, current line, execution events, variables, errors, and topic."
+          ],
+          [
+            "AI cost",
+            "Context limits, caching, quotas, rate limiting, model selection, and optional AI usage."
+          ],
+          [
+            "AI dependency",
+            "Core execution and visualization remain functional without the AI Tutor."
+          ],
+          [
+            "User changes code",
+            "Re-parse → re-execute → regenerate events → replay the new 3D execution."
+          ],
+          [
+            "Multiple users",
+            "Isolated execution sessions and per-session resource limits."
+          ],
+          [
+            "Network attacks",
+            "Disable or tightly restrict outbound network access from the execution environment."
+          ],
+          [
+            "File attacks",
+            "Use temporary isolated filesystems and prevent access to host files."
+          ],
+          [
+            "Resource exhaustion",
+            "CPU, memory, wall-time, output-size, and event-count quotas."
+          ],
+          [
+            "Massive program output",
+            "Output size limits, truncation with clear messaging, and preserved execution status."
+          ],
+          [
+            "Animation synchronization",
+            "Central event queue, deterministic timestamps/order, and replayable event streams."
+          ],
+          [
+            "Browser crashes",
+            "Adaptive object limits, level-of-detail rendering, batching, and graceful degradation."
+          ],
+          [
+            "Mobile/small screens",
+            "Responsive layout and reduced scene complexity while keeping the 3D concept."
+          ],
+          [
+            "Classroom use",
+            "Presentation Mode, large visualization area, controlled playback, and teacher-friendly examples."
+          ],
+          [
+            "Beginner confusion",
+            "Progressive disclosure: simple explanation → real-world example → code → automatic 3D execution."
+          ],
+          [
+            "Information overload",
+            "Show essential state first; reveal advanced variables, memory, complexity, and event details on demand."
+          ],
+          [
+            "Competitive overlap",
+            "Differentiate through automatic 3D visualization of the user&#x27;s own program execution rather than only predefined algorithm animations."
+          ],
+          [
+            "Development complexity",
+            "Build in phases: execution core → event model → core 3D → DSA → library adapters → security hardening → AI → Java."
+          ],
+          [
+            "Testing every Python library",
+            "Adapter registry plus a universal generic fallback; new adapters can be added without changing the core engine."
+          ],
+          [
+            "Library version changes",
+            "Versioned adapters, compatibility tests, and fallback behavior."
+          ],
+          [
+            "Incorrect semantic mapping",
+            "Validate adapter events against actual execution state and maintain deterministic replay tests."
+          ],
+          [
+            "Concurrent executions",
+            "Queue/scheduler with per-user and global resource budgets."
+          ],
+          [
+            "Server cost spikes",
+            "Rate limits, quotas, caching, execution budgets, autoscaling, and optional local/static capabilities."
+          ],
+          [
+            "Long-running algorithms",
+            "Timeouts, progress states, cancellation, and resumable UI state where appropriate."
+          ],
+          [
+            "Complex algorithms",
+            "Abstraction levels and event summarization prevent the scene from becoming unmanageable."
+          ],
+          [
+            "Visualizer bugs",
+            "Persist/replay execution event streams so rendering can be debugged independently from execution."
+          ],
+          [
+            "Browser compatibility",
+            "Capability detection and adaptive renderer settings."
+          ],
+          [
+            "Heavy 3D assets",
+            "Prefer procedural/lightweight geometry and reuse objects through pooling and instancing."
+          ],
+          [
+            "Privacy",
+            "Minimize retention of source code/results and clearly define storage behavior."
+          ],
+          [
+            "Security versus functionality",
+            "Restrict dangerous capabilities while allowing ordinary educational computation."
+          ],
+          [
+            "Supporting everything immediately",
+            "Start with a strong Python core and expand using adapters instead of claiming universal semantic support on day one."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sec-85",
+    "number": 85,
+    "title": "85. UNIVERSAL 3D FALLBACK PRINCIPLE",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga must preserve an all-3D experience even when it cannot provide a specialized semantic visualization. The system therefore uses two levels of visualization: (1) specialized adapters for operations whose semantics are known, and (2) a generic 3D representation for unknown or unsupported operations.",
+        "plain": "Vihanga must preserve an all-3D experience even when it cannot provide a specialized semantic visualization. The system therefore uses two levels of visualization: (1) specialized adapters for operations whose semantics are known, and (2) a generic 3D representation for unknown or unsupported operations."
+      },
+      {
+        "type": "paragraph",
+        "html": "The generic representation can show the library/module, function call, inputs, observable processing state, outputs, and execution status. It must not claim to show hidden internal CPU instructions or native-library operations that were not observable.",
+        "plain": "The generic representation can show the library/module, function call, inputs, observable processing state, outputs, and execution status. It must not claim to show hidden internal CPU instructions or native-library operations that were not observable."
+      }
+    ]
+  },
+  {
+    "id": "sec-86",
+    "number": 86,
+    "title": "86. EXAMPLE: UNSUPPORTED SCIPY FUNCTION",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "If a SciPy function has a dedicated adapter, Vihanga can show domain-specific 3D behavior, such as an optimization path. If no adapter exists, Vihanga still shows the call in 3D:",
+        "plain": "If a SciPy function has a dedicated adapter, Vihanga can show domain-specific 3D behavior, such as an optimization path. If no adapter exists, Vihanga still shows the call in 3D:"
+      },
+      {
+        "type": "paragraph",
+        "html": "SCIPY MODULE → FUNCTION → INPUT OBJECTS → PROCESSING MODULE → OUTPUT OBJECTS",
+        "plain": "SCIPY MODULE → FUNCTION → INPUT OBJECTS → PROCESSING MODULE → OUTPUT OBJECTS"
+      },
+      {
+        "type": "paragraph",
+        "html": "This keeps the experience visual without inventing internal execution details.",
+        "plain": "This keeps the experience visual without inventing internal execution details."
+      }
+    ]
+  },
+  {
+    "id": "sec-87",
+    "number": 87,
+    "title": "87. LIMITATION THAT MUST NEVER BE MISREPRESENTED",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Vihanga aims for universal 3D representation, not impossible instruction-level visualization of every third-party implementation. When internal execution details are observable, Vihanga visualizes them. When they are not observable, Vihanga visualizes the operation at the highest reliable abstraction level.",
+        "plain": "Vihanga aims for universal 3D representation, not impossible instruction-level visualization of every third-party implementation. When internal execution details are observable, Vihanga visualizes them. When they are not observable, Vihanga visualizes the operation at the highest reliable abstraction level."
+      }
+    ]
+  },
+  {
+    "id": "sec-88",
+    "number": 88,
+    "title": "88. LIMITATION-RESOLUTION DESIGN RULE",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Every limitation must map to one of four responses: solve it technically, contain it with limits, represent it generically in 3D, or clearly communicate the abstraction boundary. Vihanga must never silently change user code or fabricate an animation that is not supported by actual execution information.",
+        "plain": "Every limitation must map to one of four responses: solve it technically, contain it with limits, represent it generically in 3D, or clearly communicate the abstraction boundary. Vihanga must never silently change user code or fabricate an animation that is not supported by actual execution information."
+      }
+    ]
+  },
+  {
+    "id": "sec-89",
+    "number": 89,
+    "title": "89. FINAL ENGINEERING GUARANTEE",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "The central guarantee of Vihanga is not that every hidden implementation detail of every library will be visible. The guarantee is that the platform will turn reliable, observable program execution into a synchronized 3D experience and will provide a useful 3D representation when specialized semantics are unavailable.",
+        "plain": "The central guarantee of Vihanga is not that every hidden implementation detail of every library will be visible. The guarantee is that the platform will turn reliable, observable program execution into a synchronized 3D experience and will provide a useful 3D representation when specialized semantics are unavailable."
+      }
+    ]
+  },
+  {
+    "id": "sec-90",
+    "number": 90,
+    "title": "90. ADAPTER REGISTRY VERSIONING, TESTING & ROLLBACK",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Every specialized library adapter must be independently versioned and tested. The core execution engine must not depend on one adapter being permanently correct.",
+        "plain": "Every specialized library adapter must be independently versioned and tested. The core execution engine must not depend on one adapter being permanently correct."
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-110",
+    "number": 110,
+    "title": "Adapter record requirements:",
+    "level": 2,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "library name and supported version range",
+        "plain": "library name and supported version range"
+      },
+      {
+        "type": "bullet",
+        "html": "adapter version",
+        "plain": "adapter version"
+      },
+      {
+        "type": "bullet",
+        "html": "supported functions/classes",
+        "plain": "supported functions/classes"
+      },
+      {
+        "type": "bullet",
+        "html": "event types produced",
+        "plain": "event types produced"
+      },
+      {
+        "type": "bullet",
+        "html": "expected input/output state model",
+        "plain": "expected input/output state model"
+      },
+      {
+        "type": "bullet",
+        "html": "known limitations and unsupported cases",
+        "plain": "known limitations and unsupported cases"
+      },
+      {
+        "type": "bullet",
+        "html": "compatibility status",
+        "plain": "compatibility status"
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-111",
+    "number": 111,
+    "title": "Deployment strategy:",
+    "level": 2,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Adapters are packaged independently from the core visualization engine.",
+        "plain": "Adapters are packaged independently from the core visualization engine."
+      },
+      {
+        "type": "bullet",
+        "html": "A registry maps a library/version/function to the compatible adapter.",
+        "plain": "A registry maps a library/version/function to the compatible adapter."
+      },
+      {
+        "type": "bullet",
+        "html": "If no compatible adapter is found, Vihanga automatically uses the generic 3D fallback.",
+        "plain": "If no compatible adapter is found, Vihanga automatically uses the generic 3D fallback."
+      },
+      {
+        "type": "bullet",
+        "html": "A new adapter version is deployed only after automated tests pass.",
+        "plain": "A new adapter version is deployed only after automated tests pass."
+      },
+      {
+        "type": "bullet",
+        "html": "Production rollout should support staged deployment so a faulty adapter can be disabled without disabling Vihanga itself.",
+        "plain": "Production rollout should support staged deployment so a faulty adapter can be disabled without disabling Vihanga itself."
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-112",
+    "number": 112,
+    "title": "CI/CD validation:",
+    "level": 2,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "bullet",
+        "html": "Unit tests validate adapter event generation.",
+        "plain": "Unit tests validate adapter event generation."
+      },
+      {
+        "type": "bullet",
+        "html": "Golden execution traces compare expected events with actual events.",
+        "plain": "Golden execution traces compare expected events with actual events."
+      },
+      {
+        "type": "bullet",
+        "html": "Visualization tests verify that required event types map to valid 3D actions.",
+        "plain": "Visualization tests verify that required event types map to valid 3D actions."
+      },
+      {
+        "type": "bullet",
+        "html": "Compatibility tests run against every supported library version.",
+        "plain": "Compatibility tests run against every supported library version."
+      },
+      {
+        "type": "bullet",
+        "html": "Security tests verify that adapters cannot bypass sandbox restrictions.",
+        "plain": "Security tests verify that adapters cannot bypass sandbox restrictions."
+      },
+      {
+        "type": "bullet",
+        "html": "Regression tests replay previously captured execution traces after every adapter change.",
+        "plain": "Regression tests replay previously captured execution traces after every adapter change."
+      }
+    ]
+  },
+  {
+    "id": "sec-sub-113",
+    "number": 113,
+    "title": "Rollback:",
+    "level": 2,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "If an adapter release produces incorrect events, crashes, or unsafe behavior, the registry can immediately route the affected library/version/function to the previous known-good adapter or to the generic 3D fallback. Rollback must not require redeploying the entire application.",
+        "plain": "If an adapter release produces incorrect events, crashes, or unsafe behavior, the registry can immediately route the affected library/version/function to the previous known-good adapter or to the generic 3D fallback. Rollback must not require redeploying the entire application."
+      },
+      {
+        "type": "paragraph",
+        "html": "Example:",
+        "plain": "Example:"
+      },
+      {
+        "type": "paragraph",
+        "html": "SciPy 1.x → Adapter v2.1 → specialized 3D visualizationIf Adapter v2.1 fails compatibility tests or production monitoring detects a regression:SciPy 1.x → Adapter v2.0 (known good)or, if necessary:SciPy 1.x → Generic 3D fallback",
+        "plain": "SciPy 1.x → Adapter v2.1 → specialized 3D visualizationIf Adapter v2.1 fails compatibility tests or production monitoring detects a regression:SciPy 1.x → Adapter v2.0 (known good)or, if necessary:SciPy 1.x → Generic 3D fallback"
+      }
+    ]
+  },
+  {
+    "id": "sec-91",
+    "number": 91,
+    "title": "91. PHASE-1 VALIDATION DELIVERABLE",
+    "level": 1,
+    "category": "Limitations, Mitigations & Adapter Registry",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "Before Phase 2 is considered validated, Vihanga should produce a short evidence record containing: the five-student protocol, participant task results, observed usability problems, representative feedback, changes made to the prototype, and a final decision about whether the core 3D visualization hypothesis is sufficiently supported to continue. The document must distinguish planned validation from completed validation.",
+        "plain": "Before Phase 2 is considered validated, Vihanga should produce a short evidence record containing: the five-student protocol, participant task results, observed usability problems, representative feedback, changes made to the prototype, and a final decision about whether the core 3D visualization hypothesis is sufficiently supported to continue. The document must distinguish planned validation from completed validation."
+      }
+    ]
+  },
+  {
+    "id": "sec-92",
+    "number": 92,
+    "title": "92. FINAL OPEN-ITEM STATUS",
+    "level": 1,
+    "category": "Open Items & Verification Status",
+    "items": [
+      {
+        "type": "paragraph",
+        "html": "After these updates, the document intentionally retains only evidence-dependent items as open. User validation remains an execution task rather than a claimed achievement. The business model remains TBD because pricing and financial assumptions should be based on measured usage and validated demand. All other identified design gaps have an explicit mechanism, fallback, test strategy, or decision boundary.",
+        "plain": "After these updates, the document intentionally retains only evidence-dependent items as open. User validation remains an execution task rather than a claimed achievement. The business model remains TBD because pricing and financial assumptions should be based on measured usage and validated demand. All other identified design gaps have an explicit mechanism, fallback, test strategy, or decision boundary."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>93. FAMILIAR REAL-WORLD INTERACTIONS IN THEORY</strong>",
+        "plain": "93. FAMILIAR REAL-WORLD INTERACTIONS IN THEORY"
+      },
+      {
+        "type": "paragraph",
+        "html": "The Theory experience should connect each DSA concept to a familiar application, device, or everyday interaction before introducing code. The purpose is to let a beginner recognize the concept from something they already use.",
+        "plain": "The Theory experience should connect each DSA concept to a familiar application, device, or everyday interaction before introducing code. The purpose is to let a beginner recognize the concept from something they already use."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Learning flow</strong>",
+        "plain": "Learning flow"
+      },
+      {
+        "type": "paragraph",
+        "html": "FAMILIAR REAL-WORLD INTERACTION → DSA CONCEPT → SIMPLE EXPLANATION → EXAMPLE CODE → RUN → AUTOMATIC 3D EXECUTION → COMPLEXITY → AI TUTOR",
+        "plain": "FAMILIAR REAL-WORLD INTERACTION → DSA CONCEPT → SIMPLE EXPLANATION → EXAMPLE CODE → RUN → AUTOMATIC 3D EXECUTION → COMPLEXITY → AI TUTOR"
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Examples of familiar interactions</strong>",
+        "plain": "Examples of familiar interactions"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "DSA Concept",
+            "Familiar Interaction",
+            "Connection to the Concept"
+          ],
+          [
+            "Queue",
+            "Spotify music queue",
+            "Songs are added to a queue and are played in order; the first item waiting is handled first (FIFO)."
+          ],
+          [
+            "Stack",
+            "Browser Back / Undo",
+            "The most recent page/action is the first one removed or reversed (LIFO)."
+          ],
+          [
+            "Linked List",
+            "Train coaches",
+            "Each coach is connected to the next coach, illustrating linked nodes."
+          ],
+          [
+            "Tree",
+            "Folders and subfolders",
+            "A folder can contain child folders/files, forming a parent-child hierarchy."
+          ],
+          [
+            "Graph",
+            "Maps and routes",
+            "Places act as nodes and roads/routes act as connections between them."
+          ],
+          [
+            "Hash Table",
+            "Phone contacts",
+            "A name/key can be used to locate an associated value such as a phone number."
+          ],
+          [
+            "Priority Queue",
+            "Hospital emergency queue",
+            "Items with higher priority are handled before lower-priority items."
+          ],
+          [
+            "Heap",
+            "Leaderboard / highest-priority item",
+            "The highest or lowest priority item can remain quickly accessible."
+          ],
+          [
+            "Binary Search",
+            "Finding a word in a dictionary",
+            "The search repeatedly narrows the remaining range instead of checking every item."
+          ],
+          [
+            "Sorting",
+            "Shopping products sorted by price",
+            "Items are rearranged according to a chosen ordering rule."
+          ],
+          [
+            "Recursion",
+            "Nested / Russian dolls",
+            "The same kind of structure appears inside itself, providing an intuitive recursion analogy."
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Theory interaction design</strong>",
+        "plain": "Theory interaction design"
+      },
+      {
+        "type": "bullet",
+        "html": "Show a small visual illustration or UI-style mockup of the familiar interaction.",
+        "plain": "Show a small visual illustration or UI-style mockup of the familiar interaction."
+      },
+      {
+        "type": "bullet",
+        "html": "Use one or two sentences to explain what the user is seeing in the familiar context.",
+        "plain": "Use one or two sentences to explain what the user is seeing in the familiar context."
+      },
+      {
+        "type": "bullet",
+        "html": "Immediately map the familiar interaction to the DSA concept.",
+        "plain": "Immediately map the familiar interaction to the DSA concept."
+      },
+      {
+        "type": "bullet",
+        "html": "Then show a small code example and let the user run it.",
+        "plain": "Then show a small code example and let the user run it."
+      },
+      {
+        "type": "bullet",
+        "html": "The same concept should transition into Vihanga&#x27;s automatic 3D execution so the learner sees the computer perform the idea.",
+        "plain": "The same concept should transition into Vihanga's automatic 3D execution so the learner sees the computer perform the idea."
+      },
+      {
+        "type": "bullet",
+        "html": "Do not present the analogy as a literal implementation claim; it is a learning aid that introduces the underlying concept.",
+        "plain": "Do not present the analogy as a literal implementation claim; it is a learning aid that introduces the underlying concept."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Example: Queue - Spotify</strong>",
+        "plain": "Example: Queue - Spotify"
+      },
+      {
+        "type": "paragraph",
+        "html": "A learner sees a simple music-player-style queue: Song A → Song B → Song C. Song A is next because it entered the waiting line first. Vihanga then labels the idea as Queue / FIFO, shows enqueue and dequeue operations, and runs the corresponding code with automatic 3D animation.",
+        "plain": "A learner sees a simple music-player-style queue: Song A → Song B → Song C. Song A is next because it entered the waiting line first. Vihanga then labels the idea as Queue / FIFO, shows enqueue and dequeue operations, and runs the corresponding code with automatic 3D animation."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>94. COLORFUL INTERACTIVE DOTTED-GRID UI BACKGROUND</strong>",
+        "plain": "94. COLORFUL INTERACTIVE DOTTED-GRID UI BACKGROUND"
+      },
+      {
+        "type": "paragraph",
+        "html": "Vihanga should use a subtle, colorful dotted-grid background as a visual identity layer for the application and selected theory/landing-page surfaces. The effect should feel modern and interactive while remaining secondary to code, text, controls, and 3D content.",
+        "plain": "Vihanga should use a subtle, colorful dotted-grid background as a visual identity layer for the application and selected theory/landing-page surfaces. The effect should feel modern and interactive while remaining secondary to code, text, controls, and 3D content."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Visual requirements</strong>",
+        "plain": "Visual requirements"
+      },
+      {
+        "type": "bullet",
+        "html": "Evenly distribute small dots across the background.",
+        "plain": "Evenly distribute small dots across the background."
+      },
+      {
+        "type": "bullet",
+        "html": "Use a restrained multi-color palette such as blue/cyan, violet/purple, and pink/magenta, with occasional green/cyan accents.",
+        "plain": "Use a restrained multi-color palette such as blue/cyan, violet/purple, and pink/magenta, with occasional green/cyan accents."
+      },
+      {
+        "type": "bullet",
+        "html": "Keep dots small and low-opacity so the background never competes with the main interface.",
+        "plain": "Keep dots small and low-opacity so the background never competes with the main interface."
+      },
+      {
+        "type": "bullet",
+        "html": "Use a soft multi-color cursor glow around the pointer.",
+        "plain": "Use a soft multi-color cursor glow around the pointer."
+      },
+      {
+        "type": "bullet",
+        "html": "When the pointer moves, nearby dots should smoothly shift toward or away from the cursor to create a depth/parallax effect.",
+        "plain": "When the pointer moves, nearby dots should smoothly shift toward or away from the cursor to create a depth/parallax effect."
+      },
+      {
+        "type": "bullet",
+        "html": "Nearby dots may subtly increase brightness or color intensity while remaining visually controlled.",
+        "plain": "Nearby dots may subtly increase brightness or color intensity while remaining visually controlled."
+      },
+      {
+        "type": "bullet",
+        "html": "The effect must remain behind UI content and must never capture clicks or interfere with buttons, text selection, code editing, or scrolling.",
+        "plain": "The effect must remain behind UI content and must never capture clicks or interfere with buttons, text selection, code editing, or scrolling."
+      },
+      {
+        "type": "bullet",
+        "html": "The animation should be lightweight, responsive, and suitable for desktop and lower-performance devices.",
+        "plain": "The animation should be lightweight, responsive, and suitable for desktop and lower-performance devices."
+      },
+      {
+        "type": "bullet",
+        "html": "Use requestAnimationFrame or an equivalent efficient animation mechanism and avoid unnecessary DOM elements for every dot.",
+        "plain": "Use requestAnimationFrame or an equivalent efficient animation mechanism and avoid unnecessary DOM elements for every dot."
+      },
+      {
+        "type": "bullet",
+        "html": "Respect prefers-reduced-motion: provide a static dotted background and remove continuous motion when reduced motion is requested.",
+        "plain": "Respect prefers-reduced-motion: provide a static dotted background and remove continuous motion when reduced motion is requested."
+      },
+      {
+        "type": "bullet",
+        "html": "The background should adapt to the container size and remain responsive rather than assuming a fixed screen size.",
+        "plain": "The background should adapt to the container size and remain responsive rather than assuming a fixed screen size."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Interaction behavior</strong>",
+        "plain": "Interaction behavior"
+      },
+      {
+        "type": "paragraph",
+        "html": "Base state: subtle colored dots are evenly distributed. Pointer state: a nearby influence radius smoothly displaces dots, with the strongest response closest to the cursor. A soft radial gradient glow follows the cursor. Pointer leave: the glow fades and dots smoothly return to their original positions. The background remains purely decorative and does not change program execution, visualization events, code behavior, or application state.",
+        "plain": "Base state: subtle colored dots are evenly distributed. Pointer state: a nearby influence radius smoothly displaces dots, with the strongest response closest to the cursor. A soft radial gradient glow follows the cursor. Pointer leave: the glow fades and dots smoothly return to their original positions. The background remains purely decorative and does not change program execution, visualization events, code behavior, or application state."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Suggested implementation</strong>",
+        "plain": "Suggested implementation"
+      },
+      {
+        "type": "bullet",
+        "html": "HTML Canvas or an equivalent GPU-friendly background layer.",
+        "plain": "HTML Canvas or an equivalent GPU-friendly background layer."
+      },
+      {
+        "type": "bullet",
+        "html": "Pointer events for cursor position tracking.",
+        "plain": "Pointer events for cursor position tracking."
+      },
+      {
+        "type": "bullet",
+        "html": "Interpolated/smoothed pointer coordinates rather than direct position jumps.",
+        "plain": "Interpolated/smoothed pointer coordinates rather than direct position jumps."
+      },
+      {
+        "type": "bullet",
+        "html": "A bounded influence radius so only nearby dots are displaced.",
+        "plain": "A bounded influence radius so only nearby dots are displaced."
+      },
+      {
+        "type": "bullet",
+        "html": "Device-pixel-ratio handling for sharp rendering without excessive resolution.",
+        "plain": "Device-pixel-ratio handling for sharp rendering without excessive resolution."
+      },
+      {
+        "type": "bullet",
+        "html": "Visibility/performance checks so animation work is reduced when the component is not visible.",
+        "plain": "Visibility/performance checks so animation work is reduced when the component is not visible."
+      },
+      {
+        "type": "bullet",
+        "html": "Pointer-events: none on the background layer so UI interaction remains unaffected.",
+        "plain": "Pointer-events: none on the background layer so UI interaction remains unaffected."
+      },
+      {
+        "type": "bullet",
+        "html": "No fixed-position overlay that blocks the application; the layer belongs to the relevant page/container.",
+        "plain": "No fixed-position overlay that blocks the application; the layer belongs to the relevant page/container."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Design principle</strong>",
+        "plain": "Design principle"
+      },
+      {
+        "type": "paragraph",
+        "html": "The colorful dotted-grid is an atmosphere and interaction layer, not an execution visualization. Unlike Vihanga&#x27;s 3D program animations, it does not claim to represent program events. Program visualizations must continue to follow the core rule: CODE OPERATION → EXECUTION EVENT → PROGRAM STATE CHANGE → VISUAL STATE CHANGE.",
+        "plain": "The colorful dotted-grid is an atmosphere and interaction layer, not an execution visualization. Unlike Vihanga's 3D program animations, it does not claim to represent program events. Program visualizations must continue to follow the core rule: CODE OPERATION → EXECUTION EVENT → PROGRAM STATE CHANGE → VISUAL STATE CHANGE."
+      },
+      {
+        "type": "paragraph",
+        "html": "<strong>Color treatment</strong>",
+        "plain": "Color treatment"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Color family",
+            "Role",
+            "Use"
+          ],
+          [
+            "Blue / Cyan",
+            "Primary technical atmosphere",
+            "Base dot field and subtle cursor response"
+          ],
+          [
+            "Violet / Purple",
+            "Depth and variation",
+            "Secondary dot clusters / glow transitions"
+          ],
+          [
+            "Pink / Magenta",
+            "Accent energy",
+            "Small percentage of dots and cursor halo"
+          ],
+          [
+            "Green / Cyan",
+            "Active accent",
+            "Occasional highlights, not dominant decoration"
+          ]
+        ]
+      }
+    ]
+  }
+]

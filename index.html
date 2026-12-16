@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIHANGA : Interactive Programming & Algorithm Visualizer</title>
+    <meta name="description" content="Write Code. Watch It Come Alive. Interactive programming environment where your code runs, produces real output, and can be visually inspected." />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.svg" />
+
+    <!-- Pyodide in-browser WebAssembly Python Engine (fallback & standalone) -->
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js" defer></script>
+    
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS with Semantic Color & Font System -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+              heading: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            },
+            colors: {
+              vihanga: {
+                indigo: '#4F46E5',
+                cyan: '#06B6D4',
+                violet: '#8B5CF6',
+                pink: '#EC4899',
+                green: '#10B981',
+                amber: '#F59E0B',
+                red: '#EF4444',
+                darkBg: '#0B0F19',
+                darkPanel: '#131B2E',
+                darkCard: '#182238',
+                darkBorder: '#1E293B',
+                lightBg: '#F8FAFC',
+                lightPanel: '#FFFFFF',
+                lightBorder: '#E2E8F0'
+              }
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="min-h-screen overflow-x-hidden font-sans antialiased bg-slate-50 text-slate-900 dark:bg-[#080c14] dark:text-slate-100 transition-colors duration-150">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

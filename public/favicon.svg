@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="vihangaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Stylized V with ascending code wings -->
+  <path d="M7 9 L13 21 L16 25 L19 21 L25 9 L20.5 9 L16 18.5 L11.5 9 Z" fill="url(#vihangaGrad)"/>
+  <circle cx="16" cy="10" r="2.2" fill="#38BDF8"/>
+</svg>
